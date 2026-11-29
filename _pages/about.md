@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Dengzhe Hou (侯登哲)"
+title: "Dengzhe Hou"
 profile: true
 redirect_from:
   - /about/

@@ -1,6 +1,6 @@
 # Homepage text in each language. Keys match page.lang; pages without a lang use en.
 en:
-  name: 'Dengzhe Hou <span lang="zh">侯登哲</span>'
+  name: Dengzhe Hou
   role: Assistant Professor
   school: Graduate School of Information Sciences
   school_url: https://www.is.tohoku.ac.jp/en/
@@ -11,7 +11,7 @@ en:
   figure: View full-size figure for
   og_locale: en_US
 zh-CN:
-  name: '侯登哲 <span lang="en">Dengzhe Hou</span>'
+  name: 侯登哲
   role: 特任助理教授
   school: 信息科学研究科
   school_url: https://www.is.tohoku.ac.jp/en/
@@ -22,7 +22,7 @@ zh-CN:
   figure: 查看大图
   og_locale: zh_CN
 ja:
-  name: '侯 登哲 <span lang="en">Dengzhe Hou</span>'
+  name: 侯 登哲
   role: 特任助教
   school: 大学院情報科学研究科
   school_url: https://www.is.tohoku.ac.jp/jp/

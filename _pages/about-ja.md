@@ -1,6 +1,6 @@
 ---
 permalink: /ja/
-title: "侯 登哲 (Dengzhe Hou)"
+title: "侯 登哲"
 description: "東北大学大学院情報科学研究科 特任助教。研究テーマは AI4Cog、Cog4AI、AI4Brain、Brain4AI の四つです。"
 lang: ja
 profile: true

@@ -6,7 +6,10 @@
 {% endif %}
 {% assign seo_url = seo_url | default: site.github.url %}
 
-{% if page.title %}
+{% assign seo_lang = page.lang | default: "en" %}
+{% if page.profile %}
+  {% assign seo_title = site.data.i18n[seo_lang].name | append: " | " | append: site.data.i18n[seo_lang].role %}
+{% elsif page.title %}
   {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
 {% endif %}
 

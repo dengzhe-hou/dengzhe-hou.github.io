@@ -1,6 +1,6 @@
 ---
 permalink: /zh/
-title: "侯登哲 (Dengzhe Hou)"
+title: "侯登哲"
 description: "日本东北大学信息科学研究科特任助理教授，研究涵盖 AI4Cog、Cog4AI、AI4Brain 和 Brain4AI 四个方向。"
 lang: zh-CN
 profile: true

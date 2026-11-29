@@ -1,7 +1,7 @@
 {% include base_path %}
 <header class="site-header">
   <div class="site-header__inner">
-    <a class="site-title" href="{{ base_path }}/">{{ site.masthead_title | default: site.title }}</a>
+    <a class="site-title" href="{{ base_path }}/">{% if page.lang %}{{ site.data.i18n[page.lang].name }}{% else %}{{ site.masthead_title | default: site.title }}{% endif %}</a>
     <nav class="site-nav" aria-label="Main">
       <a href="{{ base_path }}/"{% if page.profile %} class="is-active" aria-current="page"{% endif %}>About</a>
       {% for link in site.data.navigation.main %}
