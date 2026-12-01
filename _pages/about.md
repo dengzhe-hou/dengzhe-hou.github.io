@@ -92,6 +92,7 @@ I received my Ph.D. under [Prof. Satoshi Shioiri](https://scholar.google.com/cit
 
 <div class="news-list" markdown="1">
 
+| **Dec 2026** | [HumanDec](/publication/2026-arxiv-humandec) preprint on arXiv, with a [project page](/HumanDec/) for results and evaluation code |
 | **Nov 2026** | [EEGJev](/publication/2026-arxiv-eegjev) preprint on arXiv, with a [project page](/EEGJev/) for the model, benchmark and comparisons |
 | **Nov 2026** | Revised preprint of [S1CogBench](/publication/2026-arxiv-s1cogbench) on arXiv (v2), now with seven open models and the API model Jev, a [community leaderboard](https://dengzhe-hou.github.io/S1CogBench/) and an extension track for new tasks |
 | **Nov 2026** | Revised survey, now titled [A Survey on Recursive Self-Improvement in Healthcare AI Agents](/publication/2026-preprints-self-evolving) (formerly Self-Evolving Agent Engineering for Healthcare), now on [alphaXiv](https://www.alphaxiv.org/abs/2611.recursive-self-improvement-healthcare-agents) with an [interactive evidence map](https://dengzhe-hou.github.io/RSI-Healthcare-Agents/) of 85 studies |

@@ -71,6 +71,7 @@ selected_research:
 
 <div class="news-list" markdown="1">
 
+| **2026年12月** | [HumanDec](/publication/2026-arxiv-humandec) 预印本已在 arXiv 公开。[项目主页](/HumanDec/)提供评测结果和代码 |
 | **2026年11月** | 在 arXiv 发布预印本 [EEGJev](/publication/2026-arxiv-eegjev)，并上线介绍模型、基准和对比结果的[项目主页](/EEGJev/) |
 | **2026年11月** | [S1CogBench](/publication/2026-arxiv-s1cogbench) 修订版预印本（v2）发布于 arXiv，现包含 7 个开源模型和 API 模型 Jev，并提供[社区排行榜](https://dengzhe-hou.github.io/S1CogBench/)和可加入新任务的扩展赛道 |
 | **2026年11月** | 综述修订并改名为 [A Survey on Recursive Self-Improvement in Healthcare AI Agents](/publication/2026-preprints-self-evolving)（原 Self-Evolving Agent Engineering for Healthcare），已发布在 [alphaXiv](https://www.alphaxiv.org/abs/2611.recursive-self-improvement-healthcare-agents)，并附有涵盖 85 项研究的[交互式证据图](https://dengzhe-hou.github.io/RSI-Healthcare-Agents/) |
