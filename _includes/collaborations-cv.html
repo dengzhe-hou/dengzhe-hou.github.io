@@ -1,0 +1,19 @@
+{% comment %}
+  The CV's exchange and collaborators lists, from _data/collaborations.yml,
+  the same data as the /collaborations/ page.
+{% endcomment %}{% include base_path %}{% assign collab = site.data.collaborations %}{% assign collab_scopes = "international,domestic" | split: "," %}
+<div class="cv-collaborations">
+{% for scope in collab_scopes %}{% assign items = collab.exchange | where: "scope", scope | sort: "date" | reverse %}{% if items.size > 0 %}
+<p><strong>{{ scope | capitalize }} Exchange:</strong></p>
+<ul>
+{% for item in items %}{% if item.url contains "://" %}{% assign href = item.url %}{% else %}{% assign href = item.url | prepend: base_path %}{% endif %}  <li><strong>{% if item.url %}<a href="{{ href }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</strong>{% if item.with %}, {{ item.with }}{% endif %}{% if item.where %}, {{ item.where }}{% endif %}, {{ item.date | date: '%b %Y' }}{% if item.end %} – {% if item.end == "present" %}present{% else %}{{ item.end | date: '%b %Y' }}{% endif %}{% endif %}{% if item.note %}
+    <ul><li>{{ item.note }}</li></ul>{% endif %}</li>
+{% endfor %}</ul>
+{% endif %}{% endfor %}
+{% for scope in collab_scopes %}{% assign people = collab.collaborators | where: "scope", scope %}{% if people.size > 0 %}
+<p><strong>{{ scope | capitalize }} Collaborators:</strong></p>
+<ul>
+{% for person in people %}{% include collab-papers.html papers=person.papers %}  <li><strong>{{ person.name }}</strong>, {{ person.affiliation }}{% if collab_count > 0 %}. Joint paper{% if collab_count != 1 %}s{% endif %}: {{ collab_links }}{% endif %}</li>
+{% endfor %}</ul>
+{% endif %}{% endfor %}
+</div>

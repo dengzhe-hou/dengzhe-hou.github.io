@@ -1,0 +1,43 @@
+{% comment %}
+  The /collaborations/ page: exchange and collaborators from
+  _data/collaborations.yml, international before domestic. The CV shows the
+  same data through collaborations-cv.html.
+{% endcomment %}
+{% include base_path %}
+{% assign collab = site.data.collaborations %}
+{% assign collab_scopes = "international,domestic" | split: "," %}
+
+{% for scope in collab_scopes %}
+  {% assign items = collab.exchange | where: "scope", scope | sort: "date" | reverse %}
+  {% if items.size > 0 %}
+<h2 class="publication-category" id="{{ scope }}-exchange">{{ scope | capitalize }} Exchange</h2>
+    {% for item in items %}
+      {% if item.url contains "://" %}{% assign href = item.url %}{% else %}{% assign href = item.url | prepend: base_path %}{% endif %}
+<article class="talk">
+  <time class="talk__date" datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: '%b %Y' }}</time>
+  <div class="talk__body">
+    <h3 class="talk__title">{% if item.url %}<a href="{{ href }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3>
+    {% if item.with or item.end %}<p class="talk__meta">{{ item.with }}{% if item.where %}, {{ item.where }}{% endif %}{% if item.end %}{% if item.with %} · {% endif %}{{ item.date | date: '%b %Y' }} – {% if item.end == "present" %}present{% else %}{{ item.end | date: '%b %Y' }}{% endif %}{% endif %}</p>{% endif %}
+    {% if item.note %}<div class="talk__excerpt"><p>{{ item.note }}</p></div>{% endif %}
+  </div>
+</article>
+    {% endfor %}
+  {% endif %}
+{% endfor %}
+
+{% for scope in collab_scopes %}
+  {% assign people = collab.collaborators | where: "scope", scope %}
+  {% if people.size > 0 %}
+<h2 class="publication-category" id="{{ scope }}-collaborators">{{ scope | capitalize }} Collaborators</h2>
+    {% for person in people %}
+      {% include collab-papers.html papers=person.papers %}
+<article class="talk">
+  <div class="talk__body">
+    <h3 class="talk__title">{{ person.name }}</h3>
+    <p class="talk__meta">{{ person.affiliation }}</p>
+    {% if collab_count > 0 %}<div class="talk__excerpt"><p>{{ collab_count }} joint paper{% if collab_count != 1 %}s{% endif %}: {{ collab_links }}</p></div>{% endif %}
+  </div>
+</article>
+    {% endfor %}
+  {% endif %}
+{% endfor %}

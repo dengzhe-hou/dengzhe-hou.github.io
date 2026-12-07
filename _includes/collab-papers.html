@@ -1,0 +1,6 @@
+{% comment %}
+  A collaborator's joint papers as links, newest first. Each link text is the
+  publication's short_title, or its title up to the first colon.
+  Usage: {% include collab-papers.html papers=person.papers %}
+  Sets collab_links (HTML) and collab_count for the caller.
+{% endcomment %}{% include base_path %}{% assign collab_count = 0 %}{% assign collab_pubs = site.publications | sort: "date" | reverse %}{% capture collab_links %}{% for p in collab_pubs %}{% assign collab_slug = p.url | split: "/" | last %}{% if include.papers contains collab_slug %}{% assign collab_count = collab_count | plus: 1 %}{% if collab_count > 1 %} · {% endif %}{% assign collab_short = p.short_title | default: p.title | split: ":" | first %}<a href="{{ base_path }}{{ p.url }}">{{ collab_short }}</a>{% endif %}{% endfor %}{% endcapture %}

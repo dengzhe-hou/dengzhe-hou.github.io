@@ -72,13 +72,7 @@ redirect_from:
   {% endfor %}</ul>
 
 ## Academic Exchange & Collaborations
-**Exchange:**
-* **Karlsruhe Institute of Technology (KIT)**, Germany, research presentation on AI, brain science and cognitive science to the KIT President during the President's visit to Tohoku University, Oct 2026
-
-**Collaborators:**
-* **Deng Li**, Lappeenranta-Lahti University of Technology (LUT), Finland. Joint work: [WMIP](/publication/2026-arxiv-wmip)
-* **Fangzhou Lin**, Tohoku University; Texas A&M University, USA; Worcester Polytechnic Institute, USA. Joint work: [WMIP](/publication/2026-arxiv-wmip), [CogBattery](/publication/2026-arxiv-cogbattery), [CogEEGAgent](/publication/2026-arxiv-cogeegagent), [KANMixer](/publication/2026-scirep-kanmixer)
-* **Zihao Wu**, University of Georgia, USA. Joint work: [Same Brain, Different Prediction](/publication/2026-arxiv-same-brain) and [A Survey on Recursive Self-Improvement in Healthcare AI Agents](/publication/2026-preprints-self-evolving)
+{% include collaborations-cv.html %}
 
 ## Teaching
   <ul class="cv-list">{% for post in site.teaching reversed %}

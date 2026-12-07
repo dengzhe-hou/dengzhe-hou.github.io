@@ -1,0 +1,77 @@
+# Academic exchange and collaborators, shown on /collaborations/ and in the CV.
+#
+# scope: international or domestic. Each part of the page is hidden while it is empty.
+# Exchange entries: date (YYYY-MM-DD; use the 1st when only the month matters),
+#   optional end (a date or "present"), title, and optional with (the other side),
+#   where, note and url. Newest first is automatic.
+# Collaborators: name, affiliation and papers, the publication slugs (the part of
+#   the publication address after /publication/). Titles and order come from the
+#   publication pages.
+
+exchange:
+  - scope: international
+    date: 2026-10-02
+    title: "Research presentation on AI, brain science and cognitive science"
+    with: "Karlsruhe Institute of Technology (KIT), Germany"
+    note: "Given to the KIT President during the President's visit to Tohoku University"
+
+  - scope: international
+    date: 2026-08-04
+    title: "Invited talk at the 12th Annual CWRU–Tohoku Data Science in Engineering and Life Sciences Symposium"
+    with: "Case Western Reserve University (CWRU)"
+    where: "Cleveland, OH, USA"
+    note: "“From Preprocessing Choices to LLM Agents: Automated and Verifiable Cognitive EEG Analysis”"
+    url: /talks/cwru-tohoku-2026
+
+  - scope: international
+    date: 2024-08-01
+    end: 2025-01-31
+    title: "Visiting PhD Scholar, Sydney Cash Lab"
+    with: "Harvard Medical School / Massachusetts General Hospital, USA"
+    note: "Department of Neurology, MGH. Advisors: Instructor Jing (Jill) Cai, Prof. Sydney S. Cash"
+
+  - scope: domestic
+    date: 2026-09-01
+    title: "Invited talk on neurotechnology at RSJ2026 Open Forum OF7"
+    with: "44th Annual Conference of the Robotics Society of Japan (RSJ2026)"
+    where: "Kanazawa"
+    note: "Forum organized by Tohoku University and NTT DATA Group"
+    url: /talks/rsj2026-of7
+
+  - scope: domestic
+    date: 2026-06-01
+    end: present
+    title: "Joint research on technology governance (TechGov)"
+    with: "NTT DATA Group"
+    note: "Research member, Tohoku University × NTT DATA Group Collaborative Research Laboratory for Technology Governance, Unprecedented-scale Data Analytics Center (UDAC)"
+    url: https://techgov.udac.tohoku.ac.jp/ja/index.html
+
+  - scope: domestic
+    date: 2026-02-01
+    title: "Participated in the Qualia Structure grant meeting"
+    url: https://en.qualia-structure.jp/news/detail/7202
+
+collaborators:
+  - scope: international
+    name: Deng Li
+    affiliation: "Lappeenranta-Lahti University of Technology (LUT), Finland"
+    papers: [2026-arxiv-wmip]
+
+  - scope: international
+    name: Fangzhou Lin
+    affiliation: "Tohoku University; Texas A&M University, USA; Worcester Polytechnic Institute, USA"
+    papers:
+      - 2026-arxiv-cd-rft
+      - 2026-arxiv-cogbattery
+      - 2026-arxiv-cogeegagent
+      - 2026-scirep-kanmixer
+      - 2026-preprints-self-evolving
+      - 2026-arxiv-pathcal
+      - 2026-arxiv-same-brain
+      - 2026-arxiv-wmip
+      - 2026-cvpr-pvir
+
+  - scope: international
+    name: Zihao Wu
+    affiliation: "University of Georgia, USA"
+    papers: [2026-preprints-self-evolving, 2026-arxiv-same-brain]

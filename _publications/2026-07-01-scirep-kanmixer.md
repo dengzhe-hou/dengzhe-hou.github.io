@@ -1,5 +1,6 @@
 ---
 title: "A Compact Kolmogorov–Arnold Network Mixer for Long-Term Time Series Forecasting"
+short_title: "KANMixer"
 collection: publications
 category: manuscripts
 permalink: /publication/2026-scirep-kanmixer
