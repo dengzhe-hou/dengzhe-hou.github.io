@@ -16,6 +16,6 @@ Decision-making in humans and AI involves multiple cognitive abilities. System O
 
 It combines human-response prediction, autonomous execution, and controlled task manipulations to reveal strengths and failures that aggregate scores miss. We find distinct behavioral profiles across the evaluated models. In these models, strong performance on some learning tasks coexists with failures to gather information or adapt to feedback, while high accuracy does not guarantee human-like responses to changing task demands. Shared readout controls show that model rankings depend partly on how choices are extracted. Separate latency comparisons with generative language models show that long responses are much slower than direct decisions, whereas matched one-token generation adds little overhead. To our knowledge, CogJev is the first benchmark of System One decision models on established cognitive experiments. It provides a common empirical basis for identifying their capabilities and limitations before integrating them into automated decision systems.
 
-This summary follows the second arXiv version (v2, November 2026). First released as S1CogBench, the name used in arXiv v1 and v2.
+This summary follows the second arXiv version (v2, November 2026).
 
 **Code:** [github.com/dengzhe-hou/CogJev](https://github.com/dengzhe-hou/CogJev) · **Project page:** [dengzhe-hou.github.io/CogJev](https://dengzhe-hou.github.io/CogJev/) · **Data:** [Hugging Face](https://huggingface.co/datasets/dengzhe-hou/CogJev)

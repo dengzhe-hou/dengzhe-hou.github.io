@@ -75,7 +75,7 @@ selected_research:
 | **2026年11月** | arXiv にプレプリント [EEGJev](/publication/2026-arxiv-eegjev) を公開。モデル、ベンチマーク、比較結果をまとめた[プロジェクトページ](/EEGJev/)も公開 |
 | **2026年11月** | [CogJev](/publication/2026-arxiv-cogjev) の改訂版プレプリント（v2）を arXiv で公開。7 つのオープンモデルと API モデル Jev を評価対象とし、[コミュニティ・リーダーボード](https://dengzhe-hou.github.io/CogJev/)と新しい課題を追加できる拡張トラックを用意 |
 | **2026年11月** | サーベイを改訂し、[A Survey on Recursive Self-Improvement in Healthcare AI Agents](/publication/2026-preprints-self-evolving)（旧 Self-Evolving Agent Engineering for Healthcare）に改題。[alphaXiv](https://www.alphaxiv.org/abs/2611.recursive-self-improvement-healthcare-agents) で公開し、85 の研究をまとめた[インタラクティブなエビデンスマップ](https://dengzhe-hou.github.io/RSI-Healthcare-Agents/)も公開 |
-| **2026年10月** | arXiv に新しいプレプリント [CogJev](/publication/2026-arxiv-cogjev)（初版の名称は S1CogBench）を公開。推論過程を出力せず、即座に一つの判断を返す System One 型意思決定モデルを、24 の認知実験で検証 |
+| **2026年10月** | arXiv に新しいプレプリント [CogJev](/publication/2026-arxiv-cogjev) を公開。推論過程を出力せず、即座に一つの判断を返す System One 型意思決定モデルを、24 の認知実験で検証 |
 | **2026年10月** | プレプリントを大幅に改訂し、[WMIP](/publication/2026-arxiv-wmip)（旧 WMF-AM）に改題。18 の LLM で新たに実験し、1 ステップの算術では正答率 84.9% だが、3〜7 回の更新後には 31.7% に下がる |
 | **2026年10月** | プレプリントを改訂し、[CogBattery](/publication/2026-arxiv-cogbattery)（旧 CogArena）に改題。54 のオープンウェイト言語モデルを 13 の認知パラダイムで人間のデータと比較し、効果の向きが一致するだけでは人間らしい行動とは言えないことを示した |
 | **2026年9月** | [RSJ2026 オープンフォーラム OF7](https://ac.rsj-web.org/2026/openforum/#of7)「テクノロジーの質的進化と組織統制」（第44回日本ロボット学会学術講演会、金沢）で**招待講演**。Michael Zielewski とともにニューロテクノロジーについて話題提供 |
