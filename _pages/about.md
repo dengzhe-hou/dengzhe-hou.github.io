@@ -23,12 +23,12 @@ selected_research:
     url: "/publication/2026-preprints-self-evolving"
     btn_label: "Read more"
     btn_class: "btn--primary"
-  - image_path: research-s1cogbench.jpg
-    strip_path: research-s1cogbench-strip.webp
-    alt: "S1CogBench overview: six example tasks among the 24 cognitive tasks, and how open and API decision models are evaluated on predicting human choices, executing their own actions and reporting probabilities"
-    title: "S1CogBench: System One Decision Models on Cognitive Experiments"
+  - image_path: research-cogjev.jpg
+    strip_path: research-cogjev-strip.webp
+    alt: "CogJev overview: six example tasks among the 24 cognitive tasks, and how open and API decision models are evaluated on predicting human choices, executing their own actions and reporting probabilities"
+    title: "CogJev: System One Decision Models on Cognitive Experiments"
     excerpt: "We test System One decision models, which return one fast decision and no text, on 24 cognitive tasks. A fast, well-formed decision does not show that the model used the evidence, and aggregate scores hide how decisions respond to task conditions."
-    url: "/publication/2026-arxiv-s1cogbench"
+    url: "/publication/2026-arxiv-cogjev"
     btn_label: "Read more"
     btn_class: "btn--primary"
   - image_path: research-cogbattery.jpg
@@ -94,9 +94,9 @@ I received my Ph.D. under [Prof. Satoshi Shioiri](https://scholar.google.com/cit
 
 | **Dec 2026** | [HumanDec](/publication/2026-arxiv-humandec) preprint on arXiv, with a [project page](/HumanDec/) for results and evaluation code |
 | **Nov 2026** | [EEGJev](/publication/2026-arxiv-eegjev) preprint on arXiv, with a [project page](/EEGJev/) for the model, benchmark and comparisons |
-| **Nov 2026** | Revised preprint of [S1CogBench](/publication/2026-arxiv-s1cogbench) on arXiv (v2), now with seven open models and the API model Jev, a [community leaderboard](https://dengzhe-hou.github.io/S1CogBench/) and an extension track for new tasks |
+| **Nov 2026** | Revised preprint of [CogJev](/publication/2026-arxiv-cogjev) on arXiv (v2), now with seven open models and the API model Jev, a [community leaderboard](https://dengzhe-hou.github.io/CogJev/) and an extension track for new tasks |
 | **Nov 2026** | Revised survey, now titled [A Survey on Recursive Self-Improvement in Healthcare AI Agents](/publication/2026-preprints-self-evolving) (formerly Self-Evolving Agent Engineering for Healthcare), now on [alphaXiv](https://www.alphaxiv.org/abs/2611.recursive-self-improvement-healthcare-agents) with an [interactive evidence map](https://dengzhe-hou.github.io/RSI-Healthcare-Agents/) of 85 studies |
-| **Oct 2026** | New preprint on arXiv, [S1CogBench](/publication/2026-arxiv-s1cogbench): System One decision models, which return one fast decision without text, tested on 24 cognitive experiments |
+| **Oct 2026** | New preprint on arXiv, [CogJev](/publication/2026-arxiv-cogjev) (first released as S1CogBench): System One decision models, which return one fast decision without text, tested on 24 cognitive experiments |
 | **Oct 2026** | Substantially revised preprint, now titled [WMIP](/publication/2026-arxiv-wmip) (formerly WMF-AM), with new experiments on 18 LLMs. Accuracy is 84.9% on single-step arithmetic but 31.7% after three to seven updates |
 | **Oct 2026** | Revised preprint, renamed [CogBattery](/publication/2026-arxiv-cogbattery) (formerly CogArena). We compare 54 open-weight language models with human data on 13 cognitive paradigms and find that matching the direction of a human effect does not establish human-like behavior |
 | **Sep 2026** | **Invited talk** at [RSJ2026 Open Forum OF7](https://ac.rsj-web.org/2026/openforum/#of7), "テクノロジーの質的進化と組織統制", 44th Annual Conference of the Robotics Society of Japan, Kanazawa. Speaking on neurotechnology with Michael Zielewski |

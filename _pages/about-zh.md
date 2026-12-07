@@ -20,12 +20,12 @@ selected_research:
     excerpt: "我们按每项研究改变的对象，从记忆、技能到训练数据生成器，梳理了 85 项医疗智能体研究。现有证据主要支持组件更新和部分生成器带来的提升，修改改进流程本身的做法还没有经过检验。"
     url: "/publication/2026-preprints-self-evolving"
     btn_label: "阅读更多"
-  - image_path: research-s1cogbench.jpg
-    strip_path: research-s1cogbench-strip.webp
-    alt: "S1CogBench 概览，展示 24 个认知任务中的 6 个示例，以及如何从预测人类选择、执行自身动作和报告概率三方面评估开源和 API 决策模型"
-    title: "S1CogBench: System One Decision Models on Cognitive Experiments"
+  - image_path: research-cogjev.jpg
+    strip_path: research-cogjev-strip.webp
+    alt: "CogJev 概览，展示 24 个认知任务中的 6 个示例，以及如何从预测人类选择、执行自身动作和报告概率三方面评估开源和 API 决策模型"
+    title: "CogJev: System One Decision Models on Cognitive Experiments"
     excerpt: "我们在 24 个认知任务上测试 System One 决策模型，这类模型只给出一个快速决策，不输出文字。决策又快又规范，并不说明模型用上了证据；汇总分数也会掩盖决策如何随任务条件变化。"
-    url: "/publication/2026-arxiv-s1cogbench"
+    url: "/publication/2026-arxiv-cogjev"
     btn_label: "阅读更多"
   - image_path: research-cogbattery.jpg
     strip_path: research-cogbattery-strip.webp
@@ -73,9 +73,9 @@ selected_research:
 
 | **2026年12月** | [HumanDec](/publication/2026-arxiv-humandec) 预印本已在 arXiv 公开。[项目主页](/HumanDec/)提供评测结果和代码 |
 | **2026年11月** | 在 arXiv 发布预印本 [EEGJev](/publication/2026-arxiv-eegjev)，并上线介绍模型、基准和对比结果的[项目主页](/EEGJev/) |
-| **2026年11月** | [S1CogBench](/publication/2026-arxiv-s1cogbench) 修订版预印本（v2）发布于 arXiv，现包含 7 个开源模型和 API 模型 Jev，并提供[社区排行榜](https://dengzhe-hou.github.io/S1CogBench/)和可加入新任务的扩展赛道 |
+| **2026年11月** | [CogJev](/publication/2026-arxiv-cogjev) 修订版预印本（v2）发布于 arXiv，现包含 7 个开源模型和 API 模型 Jev，并提供[社区排行榜](https://dengzhe-hou.github.io/CogJev/)和可加入新任务的扩展赛道 |
 | **2026年11月** | 综述修订并改名为 [A Survey on Recursive Self-Improvement in Healthcare AI Agents](/publication/2026-preprints-self-evolving)（原 Self-Evolving Agent Engineering for Healthcare），已发布在 [alphaXiv](https://www.alphaxiv.org/abs/2611.recursive-self-improvement-healthcare-agents)，并附有涵盖 85 项研究的[交互式证据图](https://dengzhe-hou.github.io/RSI-Healthcare-Agents/) |
-| **2026年10月** | 在 arXiv 发布新预印本 [S1CogBench](/publication/2026-arxiv-s1cogbench)，在 24 个认知实验上测试只给出一个快速决策、不输出文字的 System One 决策模型 |
+| **2026年10月** | 在 arXiv 发布新预印本 [CogJev](/publication/2026-arxiv-cogjev)（初版名为 S1CogBench），在 24 个认知实验上测试只给出一个快速决策、不输出文字的 System One 决策模型 |
 | **2026年10月** | 预印本大幅修订并改名为 [WMIP](/publication/2026-arxiv-wmip)（原 WMF-AM），在 18 个 LLM 上新做了实验。单步算术准确率为 84.9%，经过三到七次更新后降到 31.7% |
 | **2026年10月** | 预印本修订并改名为 [CogBattery](/publication/2026-arxiv-cogbattery)（原 CogArena），在 13 个认知范式上把 54 个开源权重语言模型与人类数据比较，发现效应方向一致并不等于行为像人 |
 | **2026年9月** | 在 [RSJ2026 开放论坛 OF7](https://ac.rsj-web.org/2026/openforum/#of7)「テクノロジーの質的進化と組織統制」（第 44 届日本机器人学会学术年会，金泽）作**特邀报告**，与 Michael Zielewski 一起介绍神经技术 |
