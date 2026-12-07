@@ -147,7 +147,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 : "profile.png" # Social media default site image
-og_description           : "Assistant Professor at Tohoku University (GSIS). Research across AI4Cog (AI for cognitive science), Cog4AI (cognitive science for AI), AI4Brain (AI for neuroscience) and Brain4AI (neuroscience for AI)." # Social media default site image description
+og_description           : "Assistant Professor at Tohoku University (GSIS). Research across AI4Cog (AI for cognitive science), Cog4AI (cognitive science for AI), AI4Brain (AI for brain science) and Brain4AI (brain science for AI)." # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:

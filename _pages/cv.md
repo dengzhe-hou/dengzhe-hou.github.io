@@ -49,7 +49,7 @@ redirect_from:
 * Cognitive science as a framework for understanding, evaluating, and improving AI systems
 * Cognitive probes and evaluation protocols for LLMs and decision models (working memory, cumulative state tracking, human-referenced cognitive task batteries, System One decision models)
 
-### AI4Brain (AI for neuroscience)
+### AI4Brain (AI for brain science)
 
 * Reliable decoding and automated analysis of EEG (preprocessing-induced instability, per-trial uncertainty, feature attribution)
 * Question-guided multi-task EEG decoding and benchmarks (EEG question answering)
@@ -57,7 +57,7 @@ redirect_from:
 * Eye movement–EEG integration (gaze-contingent paradigms, saccades and microsaccades)
 * Decision-related neural dynamics (time–frequency analysis)
 
-### Brain4AI (neuroscience for AI)
+### Brain4AI (brain science for AI)
 
 * Aligning brain signals (EEG, fMRI) with representations in large language and vision-language models
 

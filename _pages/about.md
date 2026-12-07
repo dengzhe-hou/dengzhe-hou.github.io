@@ -68,7 +68,7 @@ selected_research:
 
 I am an **Assistant Professor** at [Tohoku University](https://www.tohoku.ac.jp/en/), Japan.
 
-My research spans four connected directions, **AI4Cog** (AI for cognitive science), **Cog4AI** (cognitive science for AI), **AI4Brain** (AI for neuroscience) and **Brain4AI** (neuroscience for AI).
+My research spans four connected directions, **AI4Cog** (AI for cognitive science), **Cog4AI** (cognitive science for AI), **AI4Brain** (AI for brain science) and **Brain4AI** (brain science for AI).
 
 **I am looking for collaborators in all four directions.** [Email me](mailto:hou.dengzhe.t8@dc.tohoku.ac.jp?subject=Collaboration)
 
@@ -145,8 +145,8 @@ I am looking for master's and PhD students who want to work with me in the [Yama
 
 - **AI4Cog**, AI for cognitive science, using computational models and language models to explain human attention and decision-making and comparing them with human data
 - **Cog4AI**, cognitive science for AI, testing language and decision models with established cognitive experiments, from working-memory probes to human-referenced task batteries
-- **AI4Brain**, AI for neuroscience, making EEG analysis reliable and automated, from measuring how preprocessing and modeling choices change results to LLM agents that run and check cognitive EEG analyses, and studying attention with simultaneous EEG and eye tracking
-- **Brain4AI**, neuroscience for AI, aligning brain signals (EEG, fMRI) with representations in language and vision-language models
+- **AI4Brain**, AI for brain science, making EEG analysis reliable and automated, from measuring how preprocessing and modeling choices change results to LLM agents that run and check cognitive EEG analyses, and studying attention with simultaneous EEG and eye tracking
+- **Brain4AI**, brain science for AI, aligning brain signals (EEG, fMRI) with representations in language and vision-language models
 
 To join, apply through the GSIS entrance examination as described on the lab's [How to Join](https://yamada-lab.gr.jp/en/join.html) page. If one of these topics interests you, email me your CV and a short paragraph about your research interests, with "Prospective student" in the subject line.
 
