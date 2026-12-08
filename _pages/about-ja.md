@@ -1,7 +1,7 @@
 ---
 permalink: /ja/
 title: "侯 登哲"
-description: "東北大学大学院情報科学研究科 特任助教。研究テーマは AI4Cog、Cog4AI、AI4Brain、Brain4AI の四つです。"
+description: "東北大学大学院情報科学研究科 助教。研究テーマは AI4Cog、Cog4AI、AI4Brain、Brain4AI の四つです。"
 lang: ja
 profile: true
 
@@ -45,7 +45,7 @@ selected_research:
 
 <div class="profile-intro" markdown="1">
 
-[東北大学](https://www.tohoku.ac.jp/japanese/)大学院情報科学研究科 **特任助教**
+[東北大学](https://www.tohoku.ac.jp/japanese/)大学院情報科学研究科 **助教**
 
 研究テーマは互いに関連する次の四つです。**AI4Cog**（認知科学のための AI）、**Cog4AI**（AI のための認知科学）、**AI4Brain**（脳科学のための AI）、**Brain4AI**（AI のための脳科学）です。
 
@@ -103,7 +103,7 @@ selected_research:
 | **2026年5月** | arXiv に新しいプレプリント [Same Brain, Different Prediction](https://arxiv.org/abs/2605.07212) を公開。前処理パイプラインの違いで脳波デコーディングの予測が最大42%反転することを示し、診断法と正則化による対策を提案 |
 | **2026年5月** | プレプリントを更新。[WMF-AM v2](https://arxiv.org/abs/2603.27343) では LLM プローブをワーキングメモリの深さを軸に組み直し、累積的な状態追跡が主なボトルネックであることを切り分けた |
 | **2026年4月** | 共同研究者として参加したプレプリント [Vibe Medicine: Redefining Biomedical Research Through Human-AI Co-Work](https://arxiv.org/abs/2604.23674) を公開 |
-| **2026年4月** | 東北大学大学院情報科学研究科の**特任助教**に着任（山田研究室、情報科学国際交流推進室）。[UDAC](https://udac.tohoku.ac.jp/) ソーシャルインテグレーション研究部門を兼務 |
+| **2026年4月** | 東北大学大学院情報科学研究科の**助教**に着任（山田研究室、情報科学国際交流推進室）。[UDAC](https://udac.tohoku.ac.jp/) ソーシャルインテグレーション研究部門を兼務 |
 | **2026年4月** | 東北大学大学院情報科学研究科で [Machine Learning Basics](https://gp-ds.tohoku.ac.jp/ja/index.html) を担当 |
 | **2026年3月** | 論文 Physics-Aware Video Instance Removal Benchmark が **CVPR 2026 Workshop VGBE** に採択 |
 | **2026年3月** | LLM のワーキングメモリプローブの初版を arXiv に公開。当時の題名は [Beyond Completion: Probing Cumulative State Tracking to Predict LLM Agent Performance](https://arxiv.org/abs/2603.27343)（のちに改訂し WMF-AM に改題） |
