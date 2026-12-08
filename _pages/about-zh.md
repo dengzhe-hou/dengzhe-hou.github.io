@@ -78,6 +78,7 @@ selected_research:
 | **2026年10月** | 在 arXiv 发布新预印本 [CogJev](/publication/2026-arxiv-cogjev)，在 24 个认知实验上测试只给出一个快速决策、不输出文字的 System One 决策模型 |
 | **2026年10月** | 预印本大幅修订并改名为 [WMIP](/publication/2026-arxiv-wmip)（原 WMF-AM），在 18 个 LLM 上新做了实验。单步算术准确率为 84.9%，经过三到七次更新后降到 31.7% |
 | **2026年10月** | 预印本修订并改名为 [CogBattery](/publication/2026-arxiv-cogbattery)（原 CogArena），在 13 个认知范式上把 54 个开源权重语言模型与人类数据比较，发现效应方向一致并不等于行为像人 |
+| **2026年10月** | [卡尔斯鲁厄理工学院（KIT）](https://www.kit.edu/english/)校长 Jan S. Hesthaven 教授访问东北大学期间，向其介绍了 AI、脑科学与认知科学方面的研究 |
 | **2026年9月** | 在 [RSJ2026 开放论坛 OF7](https://ac.rsj-web.org/2026/openforum/#of7)「テクノロジーの質的進化と組織統制」（第 44 届日本机器人学会学术年会，金泽）作**特邀报告**，与 Michael Zielewski 一起介绍神经技术 |
 
 <details class="news-archive" markdown="1">

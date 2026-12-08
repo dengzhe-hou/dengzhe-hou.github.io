@@ -99,6 +99,7 @@ I received my Ph.D. under [Prof. Satoshi Shioiri](https://scholar.google.com/cit
 | **Oct 2026** | New preprint on arXiv, [CogJev](/publication/2026-arxiv-cogjev): System One decision models, which return one fast decision without text, tested on 24 cognitive experiments |
 | **Oct 2026** | Substantially revised preprint, now titled [WMIP](/publication/2026-arxiv-wmip) (formerly WMF-AM), with new experiments on 18 LLMs. Accuracy is 84.9% on single-step arithmetic but 31.7% after three to seven updates |
 | **Oct 2026** | Revised preprint, renamed [CogBattery](/publication/2026-arxiv-cogbattery) (formerly CogArena). We compare 54 open-weight language models with human data on 13 cognitive paradigms and find that matching the direction of a human effect does not establish human-like behavior |
+| **Oct 2026** | Presented research on AI, brain science and cognitive science to KIT President Prof. Jan S. Hesthaven during the [Karlsruhe Institute of Technology (KIT)](https://www.kit.edu/english/) President's visit to Tohoku University |
 | **Sep 2026** | **Invited talk** at [RSJ2026 Open Forum OF7](https://ac.rsj-web.org/2026/openforum/#of7), "テクノロジーの質的進化と組織統制", 44th Annual Conference of the Robotics Society of Japan, Kanazawa. Speaking on neurotechnology with Michael Zielewski |
 
 <details class="news-archive" markdown="1">
