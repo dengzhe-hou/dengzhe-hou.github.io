@@ -92,7 +92,7 @@ I received my Ph.D. under [Prof. Satoshi Shioiri](https://scholar.google.com/cit
 
 <div class="news-list" markdown="1">
 
-| **Dec 2026** | Presented "Research in Cognitive and AI Sciences" to a [Universiti Teknologi Malaysia (UTM)](https://www.utm.my/) delegation led by Prof. Ali Selamat, Deputy Vice-Chancellor (Research & Innovation),, during their visit to Tohoku University |
+| **Dec 2026** | Presented "Research in Cognitive and AI Sciences" to a [Universiti Teknologi Malaysia (UTM)](https://www.utm.my/) delegation led by Prof. Ali Selamat, Deputy Vice-Chancellor (Research & Innovation), during their visit to Tohoku University |
 | **Dec 2026** | [HumanDec](/publication/2026-arxiv-humandec) preprint on arXiv, with a [project page](/HumanDec/) for results and evaluation code |
 | **Nov 2026** | [EEGJev](/publication/2026-arxiv-eegjev) preprint on arXiv, with a [project page](/EEGJev/) for the model, benchmark and comparisons |
 | **Nov 2026** | Revised preprint of [CogJev](/publication/2026-arxiv-cogjev) on arXiv (v2), now with seven open models and the API model Jev, a [community leaderboard](https://dengzhe-hou.github.io/CogJev/) and an extension track for new tasks |
