@@ -92,7 +92,7 @@ redirect_from:
 * **[Best Presentation Award](https://www.is.tohoku.ac.jp/jp/activity/award/detail---id-1555.html)** (ベストプレゼンテーション賞), 32nd Doctoral Student Presentation, Tohoku University, Dec 2024
 * **ECVP Student Travel Award**, European Conference on Visual Perception, Aug 2023
 * **[JST Next Generation Researcher Challenging Research Program](https://pgd.tohoku.ac.jp/rpc/next_generation.html)** (挑戦的研究支援プロジェクト), Tohoku University, 2023 – 2025
-* **Tohoku University [GPDS](https://gp-ds.tohoku.ac.jp/ja/index.html) Research Assistant** (東北大学データ科学国際共同大学院プログラム生 & Research Assistant), Apr 2022 –
+* **Tohoku University [GPDS](https://gp-ds.tohoku.ac.jp/ja/index.html) Research Assistant** (東北大学データ科学国際共同大学院プログラム生 & Research Assistant), Apr 2022 – Mar 2026
 * **[Kamei Memorial Foundation](https://kmfo.or.jp/) Scholarship for International Students** (公益財団法人亀井記念財団外国人留学生奨学生), Apr 2021 – Mar 2023
 * **Tongji University Undergraduate Entrance Scholarship**, Sep 2016
 
@@ -116,5 +116,6 @@ redirect_from:
 * *Journal of NeuroEngineering and Rehabilitation*
 * *Scientific Reports*
 * *Discover Neuroscience*
+* *Frontiers in Artificial Intelligence*
 * European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML PKDD 2026)
 * International Joint Conference on Neural Networks (IJCNN)
