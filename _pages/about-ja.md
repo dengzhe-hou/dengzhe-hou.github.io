@@ -71,6 +71,7 @@ selected_research:
 
 <div class="news-list" markdown="1">
 
+| **2026年12月** | [マレーシア工科大学（UTM）](https://www.utm.my/)の Ali Selamat 副学長一行が東北大学を訪問した際、"Research in Cognitive and AI Sciences" と題して研究を紹介 |
 | **2026年12月** | [HumanDec](/publication/2026-arxiv-humandec) を arXiv で公開。[プロジェクトページ](/HumanDec/)に評価結果とコードを掲載 |
 | **2026年11月** | arXiv にプレプリント [EEGJev](/publication/2026-arxiv-eegjev) を公開。モデル、ベンチマーク、比較結果をまとめた[プロジェクトページ](/EEGJev/)も公開 |
 | **2026年11月** | [CogJev](/publication/2026-arxiv-cogjev) の改訂版プレプリント（v2）を arXiv で公開。7 つのオープンモデルと API モデル Jev を評価対象とし、[コミュニティ・リーダーボード](https://dengzhe-hou.github.io/CogJev/)と新しい課題を追加できる拡張トラックを用意 |
