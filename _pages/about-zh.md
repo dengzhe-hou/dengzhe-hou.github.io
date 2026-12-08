@@ -72,6 +72,7 @@ selected_research:
 <div class="news-list" markdown="1">
 
 | **2026年12月** | [马来西亚理工大学（UTM）](https://www.utm.my/)负责科研与创新的副校长 Ali Selamat 教授率团访问东北大学期间，作题为 "Research in Cognitive and AI Sciences" 的研究报告 |
+| **2026年12月** | [CogJev](/publication/2026-arxiv-cogjev)（原名 S1CogBench）修订版预印本（v3）发布于 arXiv，在 Horizon、WCST、Mouselab 等序列任务上加入 Claude Haiku 5.5 的对照，[排行榜](https://dengzhe-hou.github.io/CogJev/)同步更新 |
 | **2026年12月** | [HumanDec](/publication/2026-arxiv-humandec) 预印本已在 arXiv 公开。[项目主页](/HumanDec/)提供评测结果和代码 |
 | **2026年11月** | 在 arXiv 发布预印本 [EEGJev](/publication/2026-arxiv-eegjev)，并上线介绍模型、基准和对比结果的[项目主页](/EEGJev/) |
 | **2026年11月** | [CogJev](/publication/2026-arxiv-cogjev) 修订版预印本（v2）发布于 arXiv，现包含 7 个开源模型和 API 模型 Jev，并提供[社区排行榜](https://dengzhe-hou.github.io/CogJev/)和可加入新任务的扩展赛道 |
