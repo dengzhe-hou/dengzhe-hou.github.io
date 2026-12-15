@@ -71,6 +71,7 @@ selected_research:
 
 <div class="news-list" markdown="1">
 
+| **2026年12月** | [MSP](/publication/2026-arxiv-msp)（面向基础模型零梯度修复的模型空间编程）预印本已在 arXiv 公开，同步发布[项目主页](/Model-Space-Programming/)、[代码](https://github.com/dengzhe-hou/Model-Space-Programming)与 [MSP-Bench v1 数据](https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming) |
 | **2026年12月** | [马来西亚理工大学（UTM）](https://www.utm.my/)负责科研与创新的副校长 Ali Selamat 教授率团访问东北大学期间，作题为 "Research in Cognitive and AI Sciences" 的研究报告 |
 | **2026年12月** | [CogJev](/publication/2026-arxiv-cogjev)（原名 S1CogBench）修订版预印本（v3）发布于 arXiv，在 Horizon、WCST、Mouselab 等序列任务上加入 Claude Haiku 5.5 的对照，[排行榜](https://dengzhe-hou.github.io/CogJev/)同步更新 |
 | **2026年12月** | [HumanDec](/publication/2026-arxiv-humandec) 预印本已在 arXiv 公开。[项目主页](/HumanDec/)提供评测结果和代码 |

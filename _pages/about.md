@@ -92,6 +92,7 @@ I received my Ph.D. under [Prof. Satoshi Shioiri](https://scholar.google.com/cit
 
 <div class="news-list" markdown="1">
 
+| **Dec 2026** | [MSP](/publication/2026-arxiv-msp) preprint on arXiv (Model-Space Programming for zero-gradient repair of foundation models), with a [project page](/Model-Space-Programming/), [code](https://github.com/dengzhe-hou/Model-Space-Programming), and [MSP-Bench v1 data](https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming) |
 | **Dec 2026** | Presented "Research in Cognitive and AI Sciences" to a [Universiti Teknologi Malaysia (UTM)](https://www.utm.my/) delegation led by Prof. Ali Selamat, Deputy Vice-Chancellor (Research & Innovation), during their visit to Tohoku University |
 | **Dec 2026** | Revised preprint of [CogJev](/publication/2026-arxiv-cogjev) on arXiv (v3), formerly S1CogBench, now with Claude Haiku 5.5 compared on sequential tasks such as Horizon, WCST and Mouselab, and the [leaderboard](https://dengzhe-hou.github.io/CogJev/) updated to match |
 | **Dec 2026** | [HumanDec](/publication/2026-arxiv-humandec) preprint on arXiv, with a [project page](/HumanDec/) for results and evaluation code |

@@ -71,6 +71,7 @@ selected_research:
 
 <div class="news-list" markdown="1">
 
+| **2026年12月** | [MSP](/publication/2026-arxiv-msp)（基盤モデルの勾配なし修復に向けたモデル空間プログラミング）のプレプリントを arXiv で公開。[プロジェクトページ](/Model-Space-Programming/)、[コード](https://github.com/dengzhe-hou/Model-Space-Programming)、[MSP-Bench v1 データ](https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming)も公開 |
 | **2026年12月** | [マレーシア工科大学（UTM）](https://www.utm.my/)の Ali Selamat 副学長（研究・イノベーション担当）一行が東北大学を訪問した際、"Research in Cognitive and AI Sciences" と題して研究を紹介 |
 | **2026年12月** | [CogJev](/publication/2026-arxiv-cogjev)（旧称 S1CogBench）の改訂版プレプリント（v3）を arXiv で公開。Horizon、WCST、Mouselab などの逐次課題で Claude Haiku 5.5 との比較を追加し、[リーダーボード](https://dengzhe-hou.github.io/CogJev/)も更新 |
 | **2026年12月** | [HumanDec](/publication/2026-arxiv-humandec) を arXiv で公開。[プロジェクトページ](/HumanDec/)に評価結果とコードを掲載 |
