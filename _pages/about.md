@@ -152,7 +152,11 @@ I am looking for master's and PhD students who want to work with me in the [Yama
 - **AI4Brain**, AI for brain science, making EEG analysis reliable and automated, from measuring how preprocessing and modeling choices change results to LLM agents that run and check cognitive EEG analyses, and studying attention with simultaneous EEG and eye tracking
 - **Brain4AI**, brain science for AI, aligning brain signals (EEG, fMRI) with representations in language and vision-language models
 
-To join, apply through the GSIS entrance examination as described on the lab's [How to Join](https://yamada-lab.gr.jp/en/join.html) page. If one of these topics interests you, **[email me](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=Prospective%20student) your CV, your best paper or project with links, and your research plan, with "Prospective student" in the subject line.**
+To join, apply through the GSIS entrance examination as described on the lab's [How to Join](https://yamada-lab.gr.jp/en/join.html) page. If one of these topics interests you, **[email me](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=Prospective%20student) the following, with "Prospective student" in the subject line.**
+
+1. **Your CV**
+2. **Your best paper or project with links**
+3. **Your research plan**
 
 ## Education
 
