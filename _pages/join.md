@@ -36,3 +36,10 @@ Apply through the GSIS entrance examination as described on the lab's [How to Jo
 ### DAIF with the MEXT scholarship
 
 International applicants can also apply through [DAIF](https://sgpis.is.tohoku.ac.jp/daif/), the GSIS special program that comes with MEXT University Recommendation (October entry only). For October 2027 entry, applications close on 23 December 2026 (23:59 JST). In our lab, the DAIF letter of acceptance (Form A) is signed by Prof. Yamada as the formal supervisor, so please contact me as early as possible. You can reuse the research plan you send me when you fill in DAIF Form D. DAIF also admits a small number of self-funded students.
+
+## Funding
+
+There are two main ways to fund a PhD here.
+
+- **MEXT scholarship.** It covers tuition and pays a monthly stipend. Besides DAIF above, you can apply through the Japanese embassy in your country, and the schedule varies by embassy.
+- **[LEAP](https://pgd.tohoku.ac.jp/english/rpc/LEAP.html) stipend.** Tohoku University pays eligible doctoral students JPY 106,000 per month regardless of nationality. It cannot be combined with MEXT or other government scholarships, and international students on its standard track still pay tuition.
