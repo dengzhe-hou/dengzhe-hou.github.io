@@ -34,4 +34,21 @@ author_profile: true
 {% endif %}
 </div>
 
+<h2 class="publication-category" id="presentations">Presentations</h2>
+
+{% assign international = site.talks | where: "category", "international" | sort: "date" | reverse %}
+{% assign domestic = site.talks | where: "category", "domestic" | sort: "date" | reverse %}
+
+<h3 id="international-conferences">International Conferences</h3>
+
+{% for post in international %}
+  {% include archive-single-talk.html %}
+{% endfor %}
+
+<h3 id="domestic-conferences">Domestic Conferences</h3>
+
+{% for post in domestic %}
+  {% include archive-single-talk.html %}
+{% endfor %}
+
 

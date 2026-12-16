@@ -51,6 +51,8 @@ selected_research:
 
 **这四个方向都欢迎合作。** [发邮件给我](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=%E5%90%88%E4%BD%9C)
 
+**我也在招收硕士和博士生。** [申请方式](/zh/join/)
+
 <details id="background" class="profile-background" markdown="1">
 <summary>背景</summary>
 
@@ -124,18 +126,7 @@ selected_research:
 
 ## 招生
 
-我正在招收希望在东北大学信息科学研究科[山田研究室](https://yamada-lab.gr.jp/en/index.html)与我一起做研究的硕士和博士生。[山田和范教授（Prof. Kazunori Yamada）](https://yamada-lab.gr.jp/en/team.html)是正式导师，我作为共同导师，在下面这些课题上指导学生的日常研究。
-
-- **AI4Cog**（面向认知科学的 AI），用计算模型和语言模型解释人类的注意和决策，并与人类数据比较
-- **Cog4AI**（面向 AI 的认知科学），用成熟的认知实验测试语言模型和决策模型，从工作记忆探针到以人类数据为参照的任务组合
-- **AI4Brain**（面向脑科学的 AI），让脑电分析更可靠、更自动化，从测量预处理和建模选择如何改变结果，到能运行并检查认知脑电分析的 LLM 智能体，也包括用脑电与眼动同步记录研究注意
-- **Brain4AI**（面向 AI 的脑科学），把脑信号（EEG、fMRI）与语言模型和视觉语言模型的表征对齐
-
-入学需要按照实验室 [How to Join](https://yamada-lab.gr.jp/en/join.html) 页面的说明，报考信息科学研究科的入学考试。如果你对这些课题感兴趣，**请把以下三项发到[我的邮箱](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=Prospective%20student)，邮件标题写 "Prospective student"。**
-
-1. **简历**
-2. **你最有代表性的一篇论文或一个项目（附链接）**
-3. **研究计划**
+我正在招收希望在东北大学信息科学研究科[山田研究室](https://yamada-lab.gr.jp/en/index.html)与我一起做研究的硕士和博士生。研究课题、需要发给我的材料、面试安排，以及包括 DAIF（含 MEXT 奖学金）在内的申请途径，请看[招生页面](/zh/join/)。
 
 ## 教育背景
 

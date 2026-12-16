@@ -72,6 +72,8 @@ My research spans four connected directions, **AI4Cog** (AI for cognitive scienc
 
 **I am looking for collaborators in all four directions.** [Email me](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=Collaboration)
 
+**I am also recruiting master's and PhD students.** [How to apply](/join/)
+
 <details id="background" class="profile-background" markdown="1">
 <summary>Background</summary>
 
@@ -145,18 +147,7 @@ I received my Ph.D. under [Prof. Satoshi Shioiri](https://scholar.google.com/cit
 
 ## Prospective Students
 
-I am looking for master's and PhD students who want to work with me in the [Yamada Laboratory](https://yamada-lab.gr.jp/en/index.html) at the Graduate School of Information Sciences, Tohoku University. Prof. [Kazunori Yamada](https://yamada-lab.gr.jp/en/team.html) is the formal supervisor, and I co-advise students and guide their day-to-day research on projects such as these.
-
-- **AI4Cog**, AI for cognitive science, using computational models and language models to explain human attention and decision-making and comparing them with human data
-- **Cog4AI**, cognitive science for AI, testing language and decision models with established cognitive experiments, from working-memory probes to human-referenced task batteries
-- **AI4Brain**, AI for brain science, making EEG analysis reliable and automated, from measuring how preprocessing and modeling choices change results to LLM agents that run and check cognitive EEG analyses, and studying attention with simultaneous EEG and eye tracking
-- **Brain4AI**, brain science for AI, aligning brain signals (EEG, fMRI) with representations in language and vision-language models
-
-To join, apply through the GSIS entrance examination as described on the lab's [How to Join](https://yamada-lab.gr.jp/en/join.html) page. If one of these topics interests you, **[email me](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=Prospective%20student) the following, with "Prospective student" in the subject line.**
-
-1. **Your CV**
-2. **Your best paper or project with links**
-3. **Your research plan**
+I am looking for master's and PhD students who want to work with me in the [Yamada Laboratory](https://yamada-lab.gr.jp/en/index.html) at the Graduate School of Information Sciences, Tohoku University. See [Prospective Students](/join/) for research topics, what to send me, the interview, and how to apply, including the DAIF program with the MEXT scholarship.
 
 ## Education
 

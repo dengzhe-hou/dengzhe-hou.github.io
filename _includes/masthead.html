@@ -5,7 +5,9 @@
     <nav class="site-nav" aria-label="Main">
       <a href="{{ base_path }}/"{% if page.profile %} class="is-active" aria-current="page"{% endif %}>About</a>
       {% for link in site.data.navigation.main %}
-        {% if link.url contains 'http' %}
+        {% assign link_url = link.url %}
+        {% if page.lang and link.i18n and link.i18n[page.lang] %}{% assign link_url = link.i18n[page.lang] %}{% endif %}
+        {% if link_url contains 'http' %}
           {% assign domain = '' %}
         {% else %}
           {% assign domain = base_path %}
@@ -13,14 +15,16 @@
         {% assign active = false %}
         {% if page.url contains link.url and link.url != '/' %}{% assign active = true %}{% endif %}
         {% if page.collection and link.url contains page.collection %}{% assign active = true %}{% endif %}
-        <a href="{{ domain }}{{ link.url }}"{% if active %} class="is-active" aria-current="page"{% endif %}>{{ link.title }}</a>
+        <a href="{{ domain }}{{ link_url }}"{% if active %} class="is-active" aria-current="page"{% endif %}>{{ link.title }}</a>
       {% endfor %}
     </nav>
-    {% if page.profile %}
+    {% if page.profile or page.translations %}
       {% assign langs = site.data.i18n.languages %}
       {% assign next = langs[1] %}
       {% for l in langs %}{% if l.lang == page.lang %}{% assign next = langs[forloop.index] | default: langs[0] %}{% endif %}{% endfor %}
-      <a class="lang-btn" href="{{ base_path }}{{ next.url }}" lang="{{ next.lang }}" hreflang="{{ next.lang }}" title="{{ next.label }}"><i class="fas fa-language" aria-hidden="true"></i> {{ next.label }}</a>
+      {% assign next_url = next.url %}
+      {% if page.translations and page.translations[next.lang] %}{% assign next_url = page.translations[next.lang] %}{% endif %}
+      <a class="lang-btn" href="{{ base_path }}{{ next_url }}" lang="{{ next.lang }}" hreflang="{{ next.lang }}" title="{{ next.label }}"><i class="fas fa-language" aria-hidden="true"></i> {{ next.label }}</a>
     {% endif %}
   </div>
 </header>
