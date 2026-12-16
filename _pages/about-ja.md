@@ -131,7 +131,7 @@ selected_research:
 - **AI4Brain**（脳科学のための AI）では、信頼性が高く自動化された脳波解析を目指します。前処理やモデルの選択が結果をどう変えるかの測定から、認知脳波解析を実行して検証する LLM エージェントまでを扱い、脳波と視線の同時計測による注意研究も行います。
 - **Brain4AI**（AI のための脳科学）では、脳信号（EEG、fMRI）と言語モデルや視覚言語モデルの表現とを対応づけます。
 
-入学するには、研究室の[学生募集](https://yamada-lab.gr.jp/ja/join.html)ページにあるとおり、情報科学研究科の入学試験に出願してください。これらのテーマに興味があれば、件名に「Prospective student」と書き、CV、代表的な論文またはプロジェクト1件、研究計画を[メール](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=Prospective%20student)で送ってください。
+入学するには、研究室の[学生募集](https://yamada-lab.gr.jp/ja/join.html)ページにあるとおり、情報科学研究科の入学試験に出願してください。これらのテーマに興味があれば、**件名に「Prospective student」と書き、CV、代表的な論文またはプロジェクト1件、研究計画を[メール](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=Prospective%20student)で送ってください。**
 
 ## 学歴
 
