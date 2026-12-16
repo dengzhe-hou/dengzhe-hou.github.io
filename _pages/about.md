@@ -147,7 +147,7 @@ I received my Ph.D. under [Prof. Satoshi Shioiri](https://scholar.google.com/cit
 
 ## Prospective Students
 
-I am looking for master's and PhD students who want to work with me in the [Yamada Laboratory](https://yamada-lab.gr.jp/en/index.html) at the Graduate School of Information Sciences, Tohoku University. See [Prospective Students](/join/) for research topics, what to send me, the interview, and how to apply, including the DAIF program with the MEXT scholarship.
+I am looking for master's and PhD students who want to work with me in the [Yamada Laboratory](https://yamada-lab.gr.jp/en/index.html) at the Graduate School of Information Sciences, Tohoku University. Please contact me before you apply. The [Prospective Students](/join/) page explains the steps, from what to send me and the interview to the GSIS entrance examination, the DAIF program with the MEXT scholarship, and funding.
 
 ## Education
 

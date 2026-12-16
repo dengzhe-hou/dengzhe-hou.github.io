@@ -17,7 +17,7 @@ I am looking for master's and PhD students who want to work with me in the [Yama
 - **AI4Brain**, AI for brain science, making EEG analysis reliable and automated, from measuring how preprocessing and modeling choices change results to LLM agents that run and check cognitive EEG analyses, and studying attention with simultaneous EEG and eye tracking
 - **Brain4AI**, brain science for AI, aligning brain signals (EEG, fMRI) with representations in language and vision-language models
 
-## What to send me
+## 1. Contact me first
 
 **[Email me](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=Prospective%20student) the following, with "Prospective student" in the subject line.**
 
@@ -25,9 +25,13 @@ I am looking for master's and PhD students who want to work with me in the [Yama
 2. **Your best paper or project with links**
 3. **Your research plan**
 
+## 2. Interview
+
 After reviewing your materials, we will let you know whether you are invited to an interview. The interview consists of a 5-minute self-introduction, 10 minutes on research or projects you have done, and 10 minutes on your research plan. In both 10-minute parts, we recommend focusing on one rather than covering several.
 
-## How to apply
+## 3. Apply
+
+If we decide to go ahead after the interview, apply through one of the routes below.
 
 ### GSIS entrance examination
 
