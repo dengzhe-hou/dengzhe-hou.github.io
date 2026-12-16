@@ -131,7 +131,7 @@ selected_research:
 - **AI4Brain**（面向脑科学的 AI），让脑电分析更可靠、更自动化，从测量预处理和建模选择如何改变结果，到能运行并检查认知脑电分析的 LLM 智能体，也包括用脑电与眼动同步记录研究注意
 - **Brain4AI**（面向 AI 的脑科学），把脑信号（EEG、fMRI）与语言模型和视觉语言模型的表征对齐
 
-入学需要按照实验室 [How to Join](https://yamada-lab.gr.jp/en/join.html) 页面的说明，报考信息科学研究科的入学考试。如果你对这些课题感兴趣，请把简历和一段简短的研究兴趣介绍发到我的邮箱，邮件标题写 "Prospective student"。
+入学需要按照实验室 [How to Join](https://yamada-lab.gr.jp/en/join.html) 页面的说明，报考信息科学研究科的入学考试。如果你对这些课题感兴趣，请把简历、你最有代表性的一篇论文或一个项目，以及研究计划发到[我的邮箱](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=Prospective%20student)，邮件标题写 "Prospective student"。
 
 ## 教育背景
 
