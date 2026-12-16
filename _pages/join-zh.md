@@ -40,7 +40,8 @@ translations:
 
 ## 资助
 
-读博的资助主要有两种。
+主要的资助途径有以下几种。
 
 - **MEXT 奖学金（日本政府奖学金）。** 免学费，并按月发放奖学金。除了上面的 DAIF，也可以通过你所在国家的日本大使馆申请，日程因大使馆而异。
-- **[LEAP](https://pgd.tohoku.ac.jp/english/rpc/LEAP.html) 博士生津贴。** 东北大学向符合条件的博士生每月发放 106,000 日元，不限国籍。它不能和 MEXT 等政府奖学金同时领取，标准轨道（Standard Track）的留学生仍需自己交学费。
+- **博士生的 [LEAP](https://pgd.tohoku.ac.jp/english/rpc/LEAP.html) 津贴。** 东北大学向符合条件的博士生每月发放 106,000 日元，不限国籍。它不能和 MEXT 等政府奖学金同时领取，标准轨道（Standard Track）的留学生仍需自己交学费。
+- **硕士生的[国际卓越留学生奖学金](https://www.insc.tohoku.ac.jp/english/scholarships-for-international-students-tohoku-university-international-excellence-scholarship/)。** 从 2027 年入学的学生开始，东北大学计划为大约前三分之一的留学生硕士生提供相当于一半或全部学费的奖学金，由各研究科按入学考试或学业成绩评选。它不包含生活费，也不能和政府奖学金同时领取。

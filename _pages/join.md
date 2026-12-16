@@ -39,7 +39,8 @@ International applicants can also apply through [DAIF](https://sgpis.is.tohoku.a
 
 ## Funding
 
-There are two main ways to fund a PhD here.
+These are the main ways to fund your studies.
 
 - **MEXT scholarship.** It covers tuition and pays a monthly stipend. Besides DAIF above, you can apply through the Japanese embassy in your country, and the schedule varies by embassy.
-- **[LEAP](https://pgd.tohoku.ac.jp/english/rpc/LEAP.html) stipend.** Tohoku University pays eligible doctoral students JPY 106,000 per month regardless of nationality. It cannot be combined with MEXT or other government scholarships, and international students on its standard track still pay tuition.
+- **[LEAP](https://pgd.tohoku.ac.jp/english/rpc/LEAP.html) stipend for PhD students.** Tohoku University pays eligible doctoral students JPY 106,000 per month regardless of nationality. It cannot be combined with MEXT or other government scholarships, and international students on its standard track still pay tuition.
+- **[International Excellence Scholarship](https://www.insc.tohoku.ac.jp/english/scholarships-for-international-students-tohoku-university-international-excellence-scholarship/) for master's students.** Starting with students who enroll in 2027, Tohoku University plans to give roughly the top third of international master's students a scholarship equal to half or all of their tuition. Each graduate school selects recipients based on entrance examination results or grades. It does not cover living expenses and cannot be combined with government scholarships.
