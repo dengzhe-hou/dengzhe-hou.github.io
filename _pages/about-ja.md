@@ -49,7 +49,7 @@ selected_research:
 
 研究テーマは互いに関連する次の四つです。**AI4Cog**（認知科学のための AI）、**Cog4AI**（AI のための認知科学）、**AI4Brain**（脳科学のための AI）、**Brain4AI**（AI のための脳科学）です。
 
-**いずれのテーマでも共同研究を歓迎します。** [メールはこちら](mailto:hou.dengzhe.t8@dc.tohoku.ac.jp?subject=%E5%85%B1%E5%90%8C%E7%A0%94%E7%A9%B6)
+**いずれのテーマでも共同研究を歓迎します。** [メールはこちら](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=%E5%85%B1%E5%90%8C%E7%A0%94%E7%A9%B6)
 
 <details id="background" class="profile-background" markdown="1">
 <summary>経歴</summary>

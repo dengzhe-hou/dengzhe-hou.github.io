@@ -49,7 +49,7 @@ selected_research:
 
 我的研究涵盖四个相互关联的方向，分别是 **AI4Cog**（面向认知科学的 AI）、**Cog4AI**（面向 AI 的认知科学）、**AI4Brain**（面向脑科学的 AI）和 **Brain4AI**（面向 AI 的脑科学）。
 
-**这四个方向都欢迎合作。** [发邮件给我](mailto:hou.dengzhe.t8@dc.tohoku.ac.jp?subject=%E5%90%88%E4%BD%9C)
+**这四个方向都欢迎合作。** [发邮件给我](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=%E5%90%88%E4%BD%9C)
 
 <details id="background" class="profile-background" markdown="1">
 <summary>背景</summary>

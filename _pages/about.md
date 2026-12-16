@@ -70,7 +70,7 @@ I am an **Assistant Professor** at [Tohoku University](https://www.tohoku.ac.jp/
 
 My research spans four connected directions, **AI4Cog** (AI for cognitive science), **Cog4AI** (cognitive science for AI), **AI4Brain** (AI for brain science) and **Brain4AI** (brain science for AI).
 
-**I am looking for collaborators in all four directions.** [Email me](mailto:hou.dengzhe.t8@dc.tohoku.ac.jp?subject=Collaboration)
+**I am looking for collaborators in all four directions.** [Email me](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=Collaboration)
 
 <details id="background" class="profile-background" markdown="1">
 <summary>Background</summary>
