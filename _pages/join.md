@@ -39,7 +39,7 @@ Apply through the GSIS entrance examination as described on the lab's [How to Jo
 
 ### DAIF with the MEXT scholarship
 
-International applicants can also apply through [DAIF](https://sgpis.is.tohoku.ac.jp/daif/), the GSIS special program that comes with MEXT University Recommendation (October entry only). For October 2027 entry, applications close on 23 December 2026 (23:59 JST). In our lab, the DAIF letter of acceptance (Form A) is signed by Prof. Yamada as the formal supervisor, so please contact me as early as possible. You can reuse the research plan you send me when you fill in DAIF Form D. DAIF also admits a small number of self-funded students.
+International applicants can also apply through [DAIF](https://sgpis.is.tohoku.ac.jp/daif/), the GSIS special program that comes with MEXT University Recommendation (October entry only). For October 2027 entry, applications close on 23 December 2026 (23:59 JST), so please contact me as early as possible. DAIF also admits a small number of self-funded students.
 
 ## Funding
 
