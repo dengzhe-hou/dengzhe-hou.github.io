@@ -18,6 +18,8 @@ translations:
 - **AI4Brain**（面向脑科学的 AI），让脑电分析更可靠、更自动化，从测量预处理和建模选择如何改变结果，到能运行并检查认知脑电分析的 LLM 智能体，也包括用脑电与眼动同步记录研究注意
 - **Brain4AI**（面向 AI 的脑科学），把脑信号（EEG、fMRI）与语言模型和视觉语言模型的表征对齐
 
+本科生和交换生也可以来实习，联系方式和下面第 1 步相同。
+
 ## 1. 先联系我
 
 **请把以下三项发到[我的邮箱](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=Prospective%20student)，邮件标题写 "Prospective student"。**

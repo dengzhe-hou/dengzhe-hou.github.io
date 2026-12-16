@@ -17,6 +17,8 @@ I am looking for master's and PhD students who want to work with me in the [Yama
 - **AI4Brain**, AI for brain science, making EEG analysis reliable and automated, from measuring how preprocessing and modeling choices change results to LLM agents that run and check cognitive EEG analyses, and studying attention with simultaneous EEG and eye tracking
 - **Brain4AI**, brain science for AI, aligning brain signals (EEG, fMRI) with representations in language and vision-language models
 
+Undergraduate and exchange students are also welcome as research interns. Please contact me as described in step 1 below.
+
 ## 1. Contact me first
 
 **[Email me](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=Prospective%20student) the following, with "Prospective student" in the subject line.**

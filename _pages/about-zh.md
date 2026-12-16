@@ -51,7 +51,7 @@ selected_research:
 
 **这四个方向都欢迎合作。** [发邮件给我](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=%E5%90%88%E4%BD%9C)
 
-**我也在招收硕士和博士生。** [申请方式](/zh/join/)
+**我也在招收硕士和博士生，本科生和交换生也可以来实习。** [申请方式](/zh/join/)
 
 <details id="background" class="profile-background" markdown="1">
 <summary>背景</summary>
@@ -126,7 +126,7 @@ selected_research:
 
 ## 招生
 
-我正在招收希望在东北大学信息科学研究科[山田研究室](https://yamada-lab.gr.jp/en/index.html)与我一起做研究的硕士和博士生。正式申请前请先联系我。从需要发给我的材料、面试，到信息科学研究科入学考试、DAIF（含 MEXT 奖学金）和资助，完整流程请看[招生页面](/zh/join/)。
+我正在招收希望在东北大学信息科学研究科[山田研究室](https://yamada-lab.gr.jp/en/index.html)与我一起做研究的硕士和博士生。本科生和交换生也可以来实习。正式申请前请先联系我。从需要发给我的材料、面试，到信息科学研究科入学考试、DAIF（含 MEXT 奖学金）和资助，完整流程请看[招生页面](/zh/join/)。
 
 ## 教育背景
 
@@ -274,6 +274,7 @@ selected_research:
 ## 链接
 
 - [国际交流推进室（ILO）](https://www.is.tohoku.ac.jp/introduction/ilo/)
+- [DAIF](https://sgpis.is.tohoku.ac.jp/daif/)，信息科学研究科面向留学生的 MEXT 奖学金项目
 - [数据科学国际联合研究生院项目（GP-DS）](https://gp-ds.tohoku.ac.jp/ja/index.html)
 - [山田研究室](https://yamada-lab.gr.jp/ja/index.html)
 - [TOHOKU AI GROUP](https://tai.udac.tohoku.ac.jp/ja/index.html)，东北大学人工智能研究组

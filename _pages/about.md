@@ -72,7 +72,7 @@ My research spans four connected directions, **AI4Cog** (AI for cognitive scienc
 
 **I am looking for collaborators in all four directions.** [Email me](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=Collaboration)
 
-**I am also recruiting master's and PhD students.** [How to apply](/join/)
+**I am also recruiting master's and PhD students, and welcome undergraduate and exchange students as interns.** [How to apply](/join/)
 
 <details id="background" class="profile-background" markdown="1">
 <summary>Background</summary>
@@ -147,7 +147,7 @@ I received my Ph.D. under [Prof. Satoshi Shioiri](https://scholar.google.com/cit
 
 ## Prospective Students
 
-I am looking for master's and PhD students who want to work with me in the [Yamada Laboratory](https://yamada-lab.gr.jp/en/index.html) at the Graduate School of Information Sciences, Tohoku University. Please contact me before you apply. The [Prospective Students](/join/) page explains the steps, from what to send me and the interview to the GSIS entrance examination, the DAIF program with the MEXT scholarship, and funding.
+I am looking for master's and PhD students who want to work with me in the [Yamada Laboratory](https://yamada-lab.gr.jp/en/index.html) at the Graduate School of Information Sciences, Tohoku University. Undergraduate and exchange students are also welcome as research interns. Please contact me before you apply. The [Prospective Students](/join/) page explains the steps, from what to send me and the interview to the GSIS entrance examination, the DAIF program with the MEXT scholarship, and funding.
 
 ## Education
 
@@ -295,6 +295,7 @@ Supervisors: Prof. [Kazunori Yamada](https://yamada-lab.gr.jp/en/index.html), As
 ## Links
 
 - [International Liaison Office (ILO)](https://www.is.tohoku.ac.jp/introduction/ilo/)
+- [DAIF](https://sgpis.is.tohoku.ac.jp/daif/), GSIS program for international students with the MEXT scholarship
 - [Graduate Program in Data Science (GP-DS)](https://gp-ds.tohoku.ac.jp/ja/index.html)
 - [Yamada Laboratory](https://yamada-lab.gr.jp/en/index.html)
 - [TOHOKU AI GROUP](https://tai.udac.tohoku.ac.jp/ja/index.html), Artificial Intelligence Research Group at Tohoku University

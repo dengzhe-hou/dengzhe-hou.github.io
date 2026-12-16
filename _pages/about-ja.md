@@ -51,7 +51,7 @@ selected_research:
 
 **いずれのテーマでも共同研究を歓迎します。** [メールはこちら](mailto:dengzhe.hou.a5@tohoku.ac.jp?subject=%E5%85%B1%E5%90%8C%E7%A0%94%E7%A9%B6)
 
-**修士課程・博士課程の学生も募集しています。** [応募方法はこちら](/ja/join/)
+**修士課程・博士課程の学生も募集しています。学部生や交換留学生のインターンも歓迎します。** [応募方法はこちら](/ja/join/)
 
 <details id="background" class="profile-background" markdown="1">
 <summary>経歴</summary>
@@ -126,7 +126,7 @@ selected_research:
 
 ## 学生募集
 
-東北大学大学院情報科学研究科の[山田研究室](https://yamada-lab.gr.jp/ja/index.html)で、私と一緒に研究する修士課程・博士課程の学生を募集しています。出願の前に、まず私にご連絡ください。送っていただくものと面接から、情報科学研究科の入学試験、DAIF（国費留学生の特別プログラム）、経済的支援までの流れは[学生募集のページ](/ja/join/)をご覧ください。
+東北大学大学院情報科学研究科の[山田研究室](https://yamada-lab.gr.jp/ja/index.html)で、私と一緒に研究する修士課程・博士課程の学生を募集しています。学部生や交換留学生のインターンも歓迎します。出願の前に、まず私にご連絡ください。送っていただくものと面接から、情報科学研究科の入学試験、DAIF（国費留学生の特別プログラム）、経済的支援までの流れは[学生募集のページ](/ja/join/)をご覧ください。
 
 ## 学歴
 
@@ -274,6 +274,7 @@ selected_research:
 ## リンク
 
 - [情報科学国際交流推進室（ILO）](https://www.is.tohoku.ac.jp/introduction/ilo/)
+- [DAIF](https://sgpis.is.tohoku.ac.jp/daif/)、情報科学研究科の国費留学生特別プログラム
 - [データ科学国際共同大学院（GP-DS）](https://gp-ds.tohoku.ac.jp/ja/index.html)
 - [山田研究室](https://yamada-lab.gr.jp/ja/index.html)
 - [TOHOKU AI GROUP](https://tai.udac.tohoku.ac.jp/ja/index.html)、東北大学の人工知能研究グループ
