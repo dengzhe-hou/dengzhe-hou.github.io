@@ -6,31 +6,33 @@
 #   where, note and url. Newest first is automatic.
 # Collaborators: name, affiliation and papers, the publication slugs (the part of
 #   the publication address after /publication/). Titles and order come from the
-#   publication pages.
+#   publication pages. Use inline HTML for links in with and affiliation.
 
 exchange:
   - scope: international
     date: 2026-12-17
     title: "Q&A moderator at the AI and Machine Learning Workshop (TI-GIP 2026)"
-    with: "Indian Institute of Technology Bombay (IIT Bombay), India"
+    with: '<a href="https://www.iitb.ac.in/">Indian Institute of Technology Bombay (IIT Bombay)</a>, India'
     note: "Led the discussion in English after each student presentation during the IIT Bombay delegation’s visit to Tohoku University"
 
   - scope: international
     date: 2026-12-08
     title: "Research presentation: Research in Cognitive and AI Sciences"
-    with: "Universiti Teknologi Malaysia (UTM), Malaysia"
+    with: '<a href="https://www.utm.my/">Universiti Teknologi Malaysia (UTM)</a>, Malaysia'
     note: "Given to the UTM delegation led by Prof. Ali Selamat, Deputy Vice-Chancellor (Research & Innovation), during their visit to Tohoku University"
+    url: https://news.utm.my/2026/12/utm-and-tohoku-university-discuss-joint-research-and-grants/
 
   - scope: international
     date: 2026-10-02
     title: "Research presentation on AI, brain science and cognitive science"
-    with: "Karlsruhe Institute of Technology (KIT), Germany"
+    with: '<a href="https://www.kit.edu/english/">Karlsruhe Institute of Technology (KIT)</a>, Germany'
     note: "Given to KIT President Prof. Jan S. Hesthaven during the KIT visit to Tohoku University"
+    url: https://web.tohoku.ac.jp/ged/15963?lang=en
 
   - scope: international
     date: 2026-08-04
     title: "Invited talk at the 12th Annual CWRU–Tohoku Data Science in Engineering and Life Sciences Symposium"
-    with: "Case Western Reserve University (CWRU)"
+    with: '<a href="https://case.edu/">Case Western Reserve University (CWRU)</a>'
     where: "Cleveland, OH, USA"
     note: "“From Preprocessing Choices to LLM Agents: Automated and Verifiable Cognitive EEG Analysis”"
     url: /talks/cwru-tohoku-2026
@@ -39,13 +41,14 @@ exchange:
     date: 2024-08-01
     end: 2025-01-31
     title: "Visiting PhD Scholar, Sydney Cash Lab"
-    with: "Harvard Medical School / Massachusetts General Hospital, USA"
+    with: '<a href="https://hms.harvard.edu/">Harvard Medical School</a> / <a href="https://www.massgeneralbrigham.org/en/about/massachusetts-general-hospital">Massachusetts General Hospital</a>, USA'
     note: "Department of Neurology, MGH. Advisors: Instructor Jing (Jill) Cai, Prof. Sydney S. Cash"
+    url: https://gp-ds.tohoku.ac.jp/en/achievements/overseas-training/2024_hou.html
 
   - scope: domestic
     date: 2026-09-01
     title: "Invited talk on neurotechnology at RSJ2026 Open Forum OF7"
-    with: "44th Annual Conference of the Robotics Society of Japan (RSJ2026)"
+    with: '<a href="https://www.rsj.or.jp/event/openforum/2026/#:~:text=OF7">44th Annual Conference of the Robotics Society of Japan (RSJ2026)</a>'
     where: "Kanazawa"
     note: "Forum organized by Tohoku University and NTT DATA Group"
     url: /talks/rsj2026-of7
@@ -54,7 +57,7 @@ exchange:
     date: 2026-06-01
     end: present
     title: "Joint research on technology governance (TechGov)"
-    with: "NTT DATA Group"
+    with: '<a href="https://www.nttdata.com/global/en/">NTT DATA Group</a>'
     note: "Research member, Tohoku University × NTT DATA Group Collaborative Research Laboratory for Technology Governance, Unprecedented-scale Data Analytics Center (UDAC)"
     url: https://techgov.udac.tohoku.ac.jp/ja/index.html
 
@@ -66,12 +69,12 @@ exchange:
 collaborators:
   - scope: international
     name: Deng Li
-    affiliation: "Xiangtan University, China · Alumnus of LUT University, Finland"
+    affiliation: '<a href="https://en.xtu.edu.cn/">Xiangtan University</a>, China · Alumnus of <a href="https://www.lut.fi/en">LUT University</a>, Finland'
     papers: [2026-arxiv-wmip]
 
   - scope: international
     name: Fangzhou Lin
-    affiliation: "Tohoku University; Texas A&M University, USA; Worcester Polytechnic Institute, USA"
+    affiliation: '<a href="https://www.tohoku.ac.jp/en/">Tohoku University</a>; <a href="https://www.tamu.edu/">Texas A&amp;M University</a>, USA; <a href="https://www.wpi.edu/">Worcester Polytechnic Institute</a>, USA'
     papers:
       - 2026-arxiv-cd-rft
       - 2026-arxiv-cogbattery
@@ -85,5 +88,5 @@ collaborators:
 
   - scope: international
     name: Zihao Wu
-    affiliation: "University of Georgia, USA"
+    affiliation: '<a href="https://www.uga.edu/">University of Georgia</a>, USA'
     papers: [2026-preprints-self-evolving, 2026-arxiv-same-brain]
