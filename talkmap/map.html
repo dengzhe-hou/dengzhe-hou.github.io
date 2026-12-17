@@ -24,6 +24,7 @@
             attribution: 'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012'
         });
         var map = L.map('map', { layers: [tiles] });
+        map.attributionControl.setPrefix('<a href="https://leafletjs.com/">Leaflet</a>');
         var markers = L.markerClusterGroup({
             showCoverageOnHover: false,
             maxClusterRadius: 80
@@ -33,7 +34,10 @@
             var position = [point[1], point[2]];
             var label = point[0].replace('<br />', ' · ');
             var marker = L.marker(position, { title: label, alt: label });
-            marker.bindPopup(point[0]);
+            marker.bindPopup(point[0], {
+                autoPanPaddingTopLeft: [24, 10],
+                autoPanPaddingBottomRight: [8, 66]
+            });
             markers.addLayer(marker);
             bounds.push(position);
         });

@@ -4,8 +4,12 @@ html, body, #map {
     margin: 0;
 }
 
+#map {
+    background: #edf3f7;
+}
+
 #map .leaflet-popup-content {
-    max-width: calc(100vw - 64px);
+    max-width: calc(100vw - 76px);
     overflow-wrap: anywhere;
 }
 
