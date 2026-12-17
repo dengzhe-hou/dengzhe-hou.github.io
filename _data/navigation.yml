@@ -2,12 +2,21 @@
 
 main:
   - title: "Publications"
+    labels:
+      ja: "論文・発表"
+      zh-CN: "论文与报告"
     url: /publications/
 
   - title: "Collaborations"
+    labels:
+      ja: "交流・共同研究"
+      zh-CN: "交流与合作"
     url: /collaborations/
 
   - title: "Prospective Students"
+    labels:
+      ja: "学生募集"
+      zh-CN: "招生"
     url: /join/
     i18n:
       ja: /ja/join/

@@ -74,7 +74,7 @@ selected_research:
 <div class="news-list" markdown="1">
 
 | **2026年12月** | [MSP](/publication/2026-arxiv-msp)（面向基础模型零梯度修复的模型空间编程）预印本已在 arXiv 公开，同步发布[项目主页](/Model-Space-Programming/)、[代码](https://github.com/dengzhe-hou/Model-Space-Programming)与 [MSP-Bench v1 数据](https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming) |
-| **2026年12月** | [马来西亚理工大学（UTM）](https://www.utm.my/)负责科研与创新的副校长 Ali Selamat 教授率团访问东北大学期间，作题为 "Research in Cognitive and AI Sciences" 的研究报告 |
+| **2026年12月** | [马来西亚理工大学（UTM）](https://www.utm.my/)负责科研与创新的副校长 Ali Selamat 教授率团访问东北大学期间，作题为 "[Research in Cognitive and AI Sciences](https://news.utm.my/2026/12/utm-and-tohoku-university-discuss-joint-research-and-grants/)" 的研究报告 |
 | **2026年12月** | [CogJev](/publication/2026-arxiv-cogjev)（原名 S1CogBench）修订版预印本（v3）发布于 arXiv，在 Horizon、WCST、Mouselab 等序列任务上加入 Claude Haiku 5.5 的对照，[排行榜](https://dengzhe-hou.github.io/CogJev/)同步更新 |
 | **2026年12月** | [HumanDec](/publication/2026-arxiv-humandec) 预印本已在 arXiv 公开。[项目主页](/HumanDec/)提供评测结果和代码 |
 | **2026年11月** | 在 arXiv 发布预印本 [EEGJev](/publication/2026-arxiv-eegjev)，并上线介绍模型、基准和对比结果的[项目主页](/EEGJev/) |
@@ -83,13 +83,13 @@ selected_research:
 | **2026年10月** | 在 arXiv 发布新预印本 [CogJev](/publication/2026-arxiv-cogjev)，在 24 个认知实验上测试只给出一个快速决策、不输出文字的 System One 决策模型 |
 | **2026年10月** | 预印本大幅修订并改名为 [WMIP](/publication/2026-arxiv-wmip)（原 WMF-AM），在 18 个 LLM 上新做了实验。单步算术准确率为 84.9%，经过三到七次更新后降到 31.7% |
 | **2026年10月** | 预印本修订并改名为 [CogBattery](/publication/2026-arxiv-cogbattery)（原 CogArena），在 13 个认知范式上把 54 个开源权重语言模型与人类数据比较，发现效应方向一致并不等于行为像人 |
-| **2026年10月** | [卡尔斯鲁厄理工学院（KIT）](https://www.kit.edu/english/)校长 Jan S. Hesthaven 教授访问东北大学期间，向其介绍了 AI、脑科学与认知科学方面的研究 |
+| **2026年10月** | [卡尔斯鲁厄理工学院（KIT）](https://www.kit.edu/english/)校长 [Jan S. Hesthaven 教授访问东北大学](https://web.tohoku.ac.jp/ged/15963?lang=en)期间，向其介绍了 AI、脑科学与认知科学方面的研究 |
 | **2026年9月** | 在 [RSJ2026 开放论坛 OF7](https://www.rsj.or.jp/event/openforum/2026/#:~:text=OF7)「テクノロジーの質的進化と組織統制」（第 44 届日本机器人学会学术年会，金泽）作**特邀报告**，与 Michael Zielewski 一起介绍神经技术 |
 
 <details class="news-archive" markdown="1">
 <summary>更早的新闻</summary>
 
-| **2026年8月** | 合作报告被[日本市场营销科学学会（JIMS）研究大会](http://www.jims.gr.jp/%e7%a0%94%e7%a9%b6%e5%a4%a7%e4%bc%9a/)（早稻田大学，2026年11月14–15日）接收，题目为「生成AI活用事例における社会倫理的リスクと炎上要因の定量分析」 |
+| **2026年8月** | 合作报告被[日本市场营销科学学会（JIMS）研究大会](https://www.jims.gr.jp/%e7%a0%94%e7%a9%b6%e5%a4%a7%e4%bc%9a/)（早稻田大学，2026年11月14–15日）接收，题目为「生成AI活用事例における社会倫理的リスクと炎上要因の定量分析」 |
 | **2026年8月** | 论文 [Subject-Specific Analysis of Self-Initiated Attention Shifts from EEG](/publication/2026-arxiv-subject-specific) 被 **IEEE SMC 2026**（美国贝尔维尤）接收 |
 | **2026年8月** | [TimePre](/publication/2026-tmlr-timepre) 被 **Transactions on Machine Learning Research (TMLR)** 接收 |
 | **2026年8月** | 获得东北大学[信息科学研究科](https://www.is.tohoku.ac.jp/en/)跨学科研究项目培育支持（Interdisciplinary Research Project Development Support）的**研究资助**（负责人），课题为「認知科学実験パラダイムに基づくAIシステム認知能力評価プラットフォームの開拓」 |
@@ -115,7 +115,7 @@ selected_research:
 | **2026年2月** | 参加 [Journal Club: *The Proliferation of Consciousness Theories: What can we do next?*](https://www.youtube.com/watch?v=QqUq6q1EMXI)（Neural basis of Consciousness & Qualia Structure） |
 | **2025年12月** | 论文发表于 *Frontiers in Human Neuroscience*，[额中线 theta 波的逐渐增强可以作为自发注意转移的指标](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2025.1708257/full) |
 | **2025年4月** | 获得[日本学术振兴会特别研究员 DC2](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-25KJ0641) 资助 |
-| **2025年1月** | 结束在哈佛医学院／麻省总医院的访问研究（Sydney Cash Lab，导师 [Dr. Jing (Jill) Cai](https://scholar.google.co.jp/citations?user=ggUF_nIAAAAJ&hl=zh-CN)） |
+| **2025年1月** | 结束在[哈佛医学院／麻省总医院的访问研究](https://gp-ds.tohoku.ac.jp/en/achievements/overseas-training/2024_hou.html)（Sydney Cash Lab，导师 [Dr. Jing (Jill) Cai](https://scholar.google.co.jp/citations?user=ggUF_nIAAAAJ&hl=zh-CN)） |
 | **2024年12月** | 获得东北大学信息科学研究科[第 32 届博士后期课程学生发表会最佳报告奖](https://www.is.tohoku.ac.jp/jp/activity/award/detail---id-1555.html) |
 | **2024年10月** | 在 **Society for Neuroscience 2024** 展示两张海报 |
 | **2024年7月** | 在 **APCV 2024**（第 16 届亚太视觉会议）作两场报告 |
@@ -179,7 +179,7 @@ selected_research:
 <details markdown="1">
 <summary>导师与成绩</summary>
 
-- 导师 [赵霞副教授](https://see.tongji.edu.cn/info/1388/10495.htm)
+- 导师 [赵霞副教授](https://cse.tongji.edu.cn/6b/5d/c15581a158557/page.htm)
 - GPA 4.15 / 5.0
 
 </details>

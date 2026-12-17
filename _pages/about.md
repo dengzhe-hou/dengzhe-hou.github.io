@@ -95,7 +95,7 @@ I received my Ph.D. under [Prof. Satoshi Shioiri](https://scholar.google.com/cit
 <div class="news-list" markdown="1">
 
 | **Dec 2026** | [MSP](/publication/2026-arxiv-msp) preprint on arXiv (Model-Space Programming for zero-gradient repair of foundation models), with a [project page](/Model-Space-Programming/), [code](https://github.com/dengzhe-hou/Model-Space-Programming), and [MSP-Bench v1 data](https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming) |
-| **Dec 2026** | Presented "Research in Cognitive and AI Sciences" to a [Universiti Teknologi Malaysia (UTM)](https://www.utm.my/) delegation led by Prof. Ali Selamat, Deputy Vice-Chancellor (Research & Innovation), during their visit to Tohoku University |
+| **Dec 2026** | Presented "[Research in Cognitive and AI Sciences](https://news.utm.my/2026/12/utm-and-tohoku-university-discuss-joint-research-and-grants/)" to a [Universiti Teknologi Malaysia (UTM)](https://www.utm.my/) delegation led by Prof. Ali Selamat, Deputy Vice-Chancellor (Research & Innovation), during their visit to Tohoku University |
 | **Dec 2026** | Revised preprint of [CogJev](/publication/2026-arxiv-cogjev) on arXiv (v3), formerly S1CogBench, now with Claude Haiku 5.5 compared on sequential tasks such as Horizon, WCST and Mouselab, and the [leaderboard](https://dengzhe-hou.github.io/CogJev/) updated to match |
 | **Dec 2026** | [HumanDec](/publication/2026-arxiv-humandec) preprint on arXiv, with a [project page](/HumanDec/) for results and evaluation code |
 | **Nov 2026** | [EEGJev](/publication/2026-arxiv-eegjev) preprint on arXiv, with a [project page](/EEGJev/) for the model, benchmark and comparisons |
@@ -104,13 +104,13 @@ I received my Ph.D. under [Prof. Satoshi Shioiri](https://scholar.google.com/cit
 | **Oct 2026** | New preprint on arXiv, [CogJev](/publication/2026-arxiv-cogjev): System One decision models, which return one fast decision without text, tested on 24 cognitive experiments |
 | **Oct 2026** | Substantially revised preprint, now titled [WMIP](/publication/2026-arxiv-wmip) (formerly WMF-AM), with new experiments on 18 LLMs. Accuracy is 84.9% on single-step arithmetic but 31.7% after three to seven updates |
 | **Oct 2026** | Revised preprint, renamed [CogBattery](/publication/2026-arxiv-cogbattery) (formerly CogArena). We compare 54 open-weight language models with human data on 13 cognitive paradigms and find that matching the direction of a human effect does not establish human-like behavior |
-| **Oct 2026** | Presented research on AI, brain science and cognitive science to KIT President Prof. Jan S. Hesthaven during the [Karlsruhe Institute of Technology (KIT)](https://www.kit.edu/english/) President's visit to Tohoku University |
+| **Oct 2026** | Presented research on AI, brain science and cognitive science to KIT President Prof. Jan S. Hesthaven during the [Karlsruhe Institute of Technology (KIT)](https://www.kit.edu/english/) [President's visit to Tohoku University](https://web.tohoku.ac.jp/ged/15963?lang=en) |
 | **Sep 2026** | **Invited talk** at [RSJ2026 Open Forum OF7](https://www.rsj.or.jp/event/openforum/2026/#:~:text=OF7), "テクノロジーの質的進化と組織統制", 44th Annual Conference of the Robotics Society of Japan, Kanazawa. Speaking on neurotechnology with Michael Zielewski |
 
 <details class="news-archive" markdown="1">
 <summary>Earlier news</summary>
 
-| **Aug 2026** | Co-authored presentation accepted at the [Japan Institute of Marketing Science (JIMS) Research Conference](http://www.jims.gr.jp/%e7%a0%94%e7%a9%b6%e5%a4%a7%e4%bc%9a/), Waseda University, 14–15 Nov 2026: “生成AI活用事例における社会倫理的リスクと炎上要因の定量分析” |
+| **Aug 2026** | Co-authored presentation accepted at the [Japan Institute of Marketing Science (JIMS) Research Conference](https://www.jims.gr.jp/%e7%a0%94%e7%a9%b6%e5%a4%a7%e4%bc%9a/), Waseda University, 14–15 Nov 2026: “生成AI活用事例における社会倫理的リスクと炎上要因の定量分析” |
 | **Aug 2026** | Paper accepted at **IEEE SMC 2026** (Bellevue, USA), [Subject-Specific Analysis of Self-Initiated Attention Shifts from EEG](/publication/2026-arxiv-subject-specific) |
 | **Aug 2026** | [TimePre](/publication/2026-tmlr-timepre) accepted at **Transactions on Machine Learning Research (TMLR)** |
 | **Aug 2026** | Awarded a **research grant** (PI) from [GSIS](https://www.is.tohoku.ac.jp/en/), Tohoku University, under Interdisciplinary Research Project Development Support: 認知科学実験パラダイムに基づくAIシステム認知能力評価プラットフォームの開拓 |
@@ -136,7 +136,7 @@ I received my Ph.D. under [Prof. Satoshi Shioiri](https://scholar.google.com/cit
 | **Feb 2026** | Appeared in [Journal Club: *The Proliferation of Consciousness Theories: What can we do next?*](https://www.youtube.com/watch?v=QqUq6q1EMXI) (Neural basis of Consciousness & Qualia Structure) |
 | **Dec 2025** | Paper published in *Frontiers in Human Neuroscience*, [frontal-midline theta ramping indexes self-initiated attention shifts](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2025.1708257/full) |
 | **Apr 2025** | Awarded [JSPS DC2 Research Fellowship](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-25KJ0641) |
-| **Jan 2025** | Returned from visiting scholar position at Harvard Medical School / MGH (Sydney Cash Lab, supervised by [Dr. Jing (Jill) Cai](https://scholar.google.co.jp/citations?user=ggUF_nIAAAAJ&hl=ja)) |
+| **Jan 2025** | Returned from [visiting scholar position at Harvard Medical School / MGH](https://gp-ds.tohoku.ac.jp/en/achievements/overseas-training/2024_hou.html) (Sydney Cash Lab, supervised by [Dr. Jing (Jill) Cai](https://scholar.google.co.jp/citations?user=ggUF_nIAAAAJ&hl=ja)) |
 | **Dec 2024** | [Best Presentation Award, 32nd Doctoral Student Presentation, Tohoku University](https://www.is.tohoku.ac.jp/jp/activity/award/detail---id-1555.html) |
 | **Oct 2024** | Presented two posters at **Society for Neuroscience 2024** |
 | **Jul 2024** | Two presentations at **APCV 2024** (The 16th Asia Pacific Conference on Vision) |
@@ -200,7 +200,7 @@ Tongji University · Automation
 <details markdown="1">
 <summary>Advisor & academic record</summary>
 
-- Advisor: [Assoc. Prof. Xia Zhao](https://see.tongji.edu.cn/info/1388/10495.htm)
+- Advisor: [Assoc. Prof. Xia Zhao](https://cse.tongji.edu.cn/6b/5d/c15581a158557/page.htm)
 - GPA 4.15 / 5.0
 
 </details>

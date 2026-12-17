@@ -4,7 +4,7 @@ title: "招生"
 permalink: /zh/join/
 lang: zh-CN
 author_profile: true
-description: "在东北大学信息科学研究科山田研究室跟随侯登哲读硕士或博士的申请方式，包括 DAIF（含 MEXT 奖学金）。"
+description: "在东北大学信息科学研究科山田研究室跟随侯登哲读硕士或博士的申请方式，包括 DAIF 项目的申请条件和 MEXT 奖学金。"
 translations:
   en: /join/
   ja: /ja/join/
@@ -40,9 +40,16 @@ translations:
 
 请按照实验室 [How to Join](https://yamada-lab.gr.jp/en/join.html) 页面的说明，报考信息科学研究科的入学考试。
 
-### DAIF（含 MEXT 奖学金）
+### 留学生特别项目 DAIF
 
-国际学生也可以通过 [DAIF](https://sgpis.is.tohoku.ac.jp/daif/) 申请。DAIF 是信息科学研究科面向留学生的特别项目，与 MEXT 大学推荐奖学金一起申请，只限 10 月入学。2027 年 10 月入学的申请截止日是 2026 年 12 月 23 日（日本时间 23:59），所以请尽早联系我。DAIF 也招收少量自费生。
+[DAIF](https://sgpis.is.tohoku.ac.jp/daif/) 面向计划读完博士的国际学生，有五年制硕博连读（M+D）和三年制博士（D）两条路径，均为 10 月入学。选择硕博连读的学生仍需通过博士入学考试才能升入博士阶段。
+
+申请 2027 年 10 月入学的同学请尽早联系我。**申请截止时间为 2026 年 12 月 23 日 23:59（日本时间）。** 所有申请人（包括自费生）都须符合 MEXT 奖学金的申请资格。学历和居住地要求请查阅[官方招生简章](https://sgpis.is.tohoku.ac.jp/daif/downloads/daif-2027-application-guidelines.pdf)。
+
+- 按 DAIF 的方法换算，当前或最近一个学位课程的成绩须达到 2.30 分（满分 3.00）。英语能力证明可提交达到 CEFR B2 或以上的指定考试成绩，或由学校出具最近一个学位课程主要以英语授课的证明。英语为母语者免交。
+- 申请前须取得拟任导师签名并注明日期的接收同意书（[Form A](https://sgpis.is.tohoku.ac.jp/daif/downloads/DAIF2027_Form_A.pdf)）。本实验室由山田教授签署。另需最近就读院校的院长或同等级别及以上负责人出具推荐信（[Form B](https://sgpis.is.tohoku.ac.jp/daif/downloads/DAIF2027_Form_B.pdf)）。
+
+可以通过大学推荐申请 MEXT 奖学金。项目也招收少量自费生。硕博连读学生升入博士阶段时需另行申请延长 MEXT 资助。若未获批，博士阶段可能需要自费。
 
 ## 资助
 

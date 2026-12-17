@@ -1,5 +1,7 @@
 # Homepage text in each language. Keys match page.lang; pages without a lang use en.
 en:
+  navigation: Main
+  about: About
   name: Dengzhe Hou
   role: Assistant Professor
   school: Graduate School of Information Sciences
@@ -11,6 +13,8 @@ en:
   figure: View full-size figure for
   og_locale: en_US
 zh-CN:
+  navigation: 主导航
+  about: 首页
   name: 侯登哲
   role: 助理教授
   school: 信息科学研究科
@@ -22,6 +26,8 @@ zh-CN:
   figure: 查看大图
   og_locale: zh_CN
 ja:
+  navigation: メインメニュー
+  about: ホーム
   name: 侯 登哲
   role: 助教
   school: 大学院情報科学研究科

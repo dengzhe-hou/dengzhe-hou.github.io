@@ -32,7 +32,7 @@
 <meta name="description" content="{{ seo_description }}">
 
 {% comment %} Shared by og:description and twitter:description so both cards show the same text. {% endcomment %}
-{% if page.excerpt %}
+{% if page.description or page.excerpt %}
   {% assign social_description = seo_description %}
 {% elsif site.og_description %}
   {% assign social_description = site.og_description | strip_html | normalize_whitespace | escape_once %}
@@ -131,9 +131,12 @@
 {% if page.lang %}
   <meta property="og:locale" content="{{ site.data.i18n[page.lang].og_locale }}">
 {% else %}
-  <meta property="og:locale" content="{{ site.locale | default: "en" }}">
+  <meta property="og:locale" content="{{ site.data.i18n.en.og_locale }}">
 {% endif %}
-{% if page.profile and seo_url %}
+{% if page.translations and seo_url %}
+  {% for l in site.data.i18n.languages %}<link rel="alternate" hreflang="{{ l.lang }}" href="{{ seo_url }}{{ page.translations[l.lang] }}">
+  {% endfor %}<link rel="alternate" hreflang="x-default" href="{{ seo_url }}{{ page.translations.en }}">
+{% elsif page.profile and seo_url %}
   {% for l in site.data.i18n.languages %}<link rel="alternate" hreflang="{{ l.lang }}" href="{{ seo_url }}{{ l.url }}">
   {% endfor %}<link rel="alternate" hreflang="x-default" href="{{ seo_url }}/">
 {% endif %}

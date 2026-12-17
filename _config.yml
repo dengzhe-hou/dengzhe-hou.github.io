@@ -241,6 +241,19 @@ collections:
 
 # These settings control how pages and collections are included in the site
 defaults:
+  # Keep the six Academic Pages samples accessible at their original URLs.
+  - scope: { path: "files/paper1.pdf" }
+    values: { sitemap: false }
+  - scope: { path: "files/paper2.pdf" }
+    values: { sitemap: false }
+  - scope: { path: "files/paper3.pdf" }
+    values: { sitemap: false }
+  - scope: { path: "files/slides1.pdf" }
+    values: { sitemap: false }
+  - scope: { path: "files/slides2.pdf" }
+    values: { sitemap: false }
+  - scope: { path: "files/slides3.pdf" }
+    values: { sitemap: false }
   # _posts
   - scope:
       path: ""

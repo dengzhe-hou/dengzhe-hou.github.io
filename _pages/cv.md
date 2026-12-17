@@ -34,7 +34,7 @@ redirect_from:
   * [Graduate Program in Data Science (GPDS)](https://gp-ds.tohoku.ac.jp/ja/index.html) (joined Apr 2022)
 
 * **B.Eng.**, Electronic and Information Engineering (Automation), Tongji University, China, Sep 2016 – Jul 2020
-  * Advisor: [Assoc. Prof. Xia Zhao](https://see.tongji.edu.cn/info/1388/10495.htm)
+  * Advisor: [Assoc. Prof. Xia Zhao](https://cse.tongji.edu.cn/6b/5d/c15581a158557/page.htm)
   * GPA: 4.15/5.0 (Top 30%)
 
 ## Research Interests

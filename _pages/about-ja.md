@@ -74,7 +74,7 @@ selected_research:
 <div class="news-list" markdown="1">
 
 | **2026年12月** | [MSP](/publication/2026-arxiv-msp)（基盤モデルの勾配なし修復に向けたモデル空間プログラミング）のプレプリントを arXiv で公開。[プロジェクトページ](/Model-Space-Programming/)、[コード](https://github.com/dengzhe-hou/Model-Space-Programming)、[MSP-Bench v1 データ](https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming)も公開 |
-| **2026年12月** | [マレーシア工科大学（UTM）](https://www.utm.my/)の Ali Selamat 副学長（研究・イノベーション担当）一行が東北大学を訪問した際、"Research in Cognitive and AI Sciences" と題して研究を紹介 |
+| **2026年12月** | [マレーシア工科大学（UTM）](https://www.utm.my/)の Ali Selamat 副学長（研究・イノベーション担当）一行が東北大学を訪問した際、"[Research in Cognitive and AI Sciences](https://news.utm.my/2026/12/utm-and-tohoku-university-discuss-joint-research-and-grants/)" と題して研究を紹介 |
 | **2026年12月** | [CogJev](/publication/2026-arxiv-cogjev)（旧称 S1CogBench）の改訂版プレプリント（v3）を arXiv で公開。Horizon、WCST、Mouselab などの逐次課題で Claude Haiku 5.5 との比較を追加し、[リーダーボード](https://dengzhe-hou.github.io/CogJev/)も更新 |
 | **2026年12月** | [HumanDec](/publication/2026-arxiv-humandec) を arXiv で公開。[プロジェクトページ](/HumanDec/)に評価結果とコードを掲載 |
 | **2026年11月** | arXiv にプレプリント [EEGJev](/publication/2026-arxiv-eegjev) を公開。モデル、ベンチマーク、比較結果をまとめた[プロジェクトページ](/EEGJev/)も公開 |
@@ -83,13 +83,13 @@ selected_research:
 | **2026年10月** | arXiv に新しいプレプリント [CogJev](/publication/2026-arxiv-cogjev) を公開。推論過程を出力せず、即座に一つの判断を返す System One 型意思決定モデルを、24 の認知実験で検証 |
 | **2026年10月** | プレプリントを大幅に改訂し、[WMIP](/publication/2026-arxiv-wmip)（旧 WMF-AM）に改題。18 の LLM で新たに実験し、1 ステップの算術では正答率 84.9% だが、3〜7 回の更新後には 31.7% に下がる |
 | **2026年10月** | プレプリントを改訂し、[CogBattery](/publication/2026-arxiv-cogbattery)（旧 CogArena）に改題。54 のオープンウェイト言語モデルを 13 の認知パラダイムで人間のデータと比較し、効果の向きが一致するだけでは人間らしい行動とは言えないことを示した |
-| **2026年10月** | [カールスルーエ工科大学（KIT）](https://www.kit.edu/english/)の Jan S. Hesthaven 学長が東北大学を訪問した際、AI・脳科学・認知科学に関する研究を紹介 |
+| **2026年10月** | [カールスルーエ工科大学（KIT）](https://www.kit.edu/english/)の [Jan S. Hesthaven 学長が東北大学を訪問](https://web.tohoku.ac.jp/ged/15963?lang=en)した際、AI・脳科学・認知科学に関する研究を紹介 |
 | **2026年9月** | [RSJ2026 オープンフォーラム OF7](https://www.rsj.or.jp/event/openforum/2026/#:~:text=OF7)「テクノロジーの質的進化と組織統制」（第44回日本ロボット学会学術講演会、金沢）で**招待講演**。Michael Zielewski とともにニューロテクノロジーについて話題提供 |
 
 <details class="news-archive" markdown="1">
 <summary>以前のニュース</summary>
 
-| **2026年8月** | 共著の発表が[日本マーケティング・サイエンス学会（JIMS）研究大会](http://www.jims.gr.jp/%e7%a0%94%e7%a9%b6%e5%a4%a7%e4%bc%9a/)（早稲田大学、2026年11月14–15日）に採択。「生成AI活用事例における社会倫理的リスクと炎上要因の定量分析」 |
+| **2026年8月** | 共著の発表が[日本マーケティング・サイエンス学会（JIMS）研究大会](https://www.jims.gr.jp/%e7%a0%94%e7%a9%b6%e5%a4%a7%e4%bc%9a/)（早稲田大学、2026年11月14–15日）に採択。「生成AI活用事例における社会倫理的リスクと炎上要因の定量分析」 |
 | **2026年8月** | 論文 [Subject-Specific Analysis of Self-Initiated Attention Shifts from EEG](/publication/2026-arxiv-subject-specific) が **IEEE SMC 2026**（米国ベルビュー）に採択 |
 | **2026年8月** | [TimePre](/publication/2026-tmlr-timepre) が **Transactions on Machine Learning Research (TMLR)** に採択 |
 | **2026年8月** | 東北大学[情報科学研究科](https://www.is.tohoku.ac.jp/jp/)の**研究助成**（代表、Interdisciplinary Research Project Development Support）に採択。「認知科学実験パラダイムに基づくAIシステム認知能力評価プラットフォームの開拓」 |
@@ -115,7 +115,7 @@ selected_research:
 | **2026年2月** | [Journal Club: *The Proliferation of Consciousness Theories: What can we do next?*](https://www.youtube.com/watch?v=QqUq6q1EMXI)（Neural basis of Consciousness & Qualia Structure）に出演 |
 | **2025年12月** | *Frontiers in Human Neuroscience* に論文が掲載。[前頭正中線シータ波の漸増が自発的注意シフトの指標になることを示した](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2025.1708257/full) |
 | **2025年4月** | [日本学術振興会 特別研究員 DC2](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-25KJ0641) に採用 |
-| **2025年1月** | ハーバード大学医学大学院／MGH での客員研究（Sydney Cash Lab、指導 [Dr. Jing (Jill) Cai](https://scholar.google.co.jp/citations?user=ggUF_nIAAAAJ&hl=ja)）を終えて帰国 |
+| **2025年1月** | [ハーバード大学医学大学院／MGH での客員研究](https://gp-ds.tohoku.ac.jp/en/achievements/overseas-training/2024_hou.html)（Sydney Cash Lab、指導 [Dr. Jing (Jill) Cai](https://scholar.google.co.jp/citations?user=ggUF_nIAAAAJ&hl=ja)）を終えて帰国 |
 | **2024年12月** | [第32回博士後期課程学生発表会 ベストプレゼンテーション賞](https://www.is.tohoku.ac.jp/jp/activity/award/detail---id-1555.html)（東北大学大学院情報科学研究科）を受賞 |
 | **2024年10月** | **Society for Neuroscience 2024** でポスター発表2件 |
 | **2024年7月** | **APCV 2024**（第16回 Asia Pacific Conference on Vision）で2件発表 |
@@ -179,7 +179,7 @@ selected_research:
 <details markdown="1">
 <summary>指導教員と成績</summary>
 
-- 指導教員 [趙 霞 准教授](https://see.tongji.edu.cn/info/1388/10495.htm)
+- 指導教員 [趙 霞 准教授](https://cse.tongji.edu.cn/6b/5d/c15581a158557/page.htm)
 - GPA 4.15 / 5.0
 
 </details>

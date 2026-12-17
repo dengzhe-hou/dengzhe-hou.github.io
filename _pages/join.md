@@ -3,7 +3,7 @@ layout: archive
 title: "Prospective Students"
 permalink: /join/
 author_profile: true
-description: "How to apply for a master's or PhD position with Dengzhe Hou in the Yamada Laboratory, GSIS, Tohoku University, including the DAIF program with the MEXT scholarship."
+description: "How to apply for a master's or PhD position with Dengzhe Hou in the Yamada Laboratory, GSIS, Tohoku University, including DAIF eligibility and MEXT funding."
 translations:
   en: /join/
   ja: /ja/join/
@@ -39,9 +39,16 @@ If we decide to go ahead after the interview, apply through one of the routes be
 
 Apply through the GSIS entrance examination as described on the lab's [How to Join](https://yamada-lab.gr.jp/en/join.html) page.
 
-### DAIF with the MEXT scholarship
+### DAIF for international students
 
-International applicants can also apply through [DAIF](https://sgpis.is.tohoku.ac.jp/daif/), the GSIS special program that comes with MEXT University Recommendation (October entry only). For October 2027 entry, applications close on 23 December 2026 (23:59 JST), so please contact me as early as possible. DAIF also admits a small number of self-funded students.
+[DAIF](https://sgpis.is.tohoku.ac.jp/daif/) is for international students who intend to complete a PhD. You can apply for the five-year master’s and doctoral track (M+D) or the three-year doctoral track (D). Both start in October. M+D students must pass a separate entrance exam to progress to the doctoral stage.
+
+For October 2027 entry, please contact me early. **Applications close on 23 December 2026 at 23:59 JST.** All applicants, including self-funded students, must meet the MEXT eligibility criteria. See the [application guidelines](https://sgpis.is.tohoku.ac.jp/daif/downloads/daif-2027-application-guidelines.pdf) for degree and residency requirements.
+
+- Your current or most recent degree must have an evaluation score of at least 2.30 out of 3.00 on the DAIF scale. For English, submit a designated test score at CEFR B2 or higher or official proof that English is the main language of instruction for your most recent degree. Native English speakers are exempt from providing proof.
+- Your prospective supervisor (Prof. Yamada in our lab) must sign and date [Form A](https://sgpis.is.tohoku.ac.jp/daif/downloads/DAIF2027_Form_A.pdf) before you apply. You also need a recommendation from the dean or an equivalent or higher official at your most recent institution (see [Form B](https://sgpis.is.tohoku.ac.jp/daif/downloads/DAIF2027_Form_B.pdf)).
+
+You can apply for a MEXT scholarship through university recommendation. DAIF also offers a limited number of self-funded places. On the M+D track, you must apply separately to extend MEXT funding to the doctoral stage. Approval is not guaranteed, so plan for possible self-funding.
 
 ## Funding
 

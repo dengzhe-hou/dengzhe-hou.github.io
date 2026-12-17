@@ -1,39 +1,20 @@
 ---
 permalink: /terms/
-title: "Terms and Privacy Policy"
-modified: 2016-06-06
+title: "Privacy Policy"
+description: "How GitHub Pages hosts this site, which external services it uses, and how to contact me."
+modified: 2026-12-17
 ---
 
-{% include base_path %}
-{% include toc %}
+## Hosting
 
-## Privacy Policy
+[GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) hosts this site. GitHub logs visitors’ IP addresses for security, even when they are signed out. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for details.
 
-The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
+## External services
 
-First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+Your browser loads fonts from Google Fonts and scripts and styles from cdnjs and jsDelivr. The [talk map](/talkmap.html) also loads map tiles from Esri. These providers receive your IP address when your browser requests those resources.
 
-### Log Files
+This site does not use Google Analytics or Disqus.
 
-Like many other websites, this site uses log files to help learn about when, from where, and how often traffic flows to this site. The information in these log files include:
+## Contact
 
-* Internet Protocol addresses (IP)
-* Types of browser
-* Internet Service Provider (ISP)
-* Date and time stamp
-* Referring and exit pages
-* Number of clicks
-
-All of this information is not linked to anything that is personally identifiable.
-
-### Cookies and Web Beacons
-
-When you visit this site "convenience" cookies are stored on your computer when you submit a comment to help you log in faster to [Disqus](https://disqus.com) the next time you leave a comment.
-
-Third-party advertisers may also place and read cookies on your browser and/or use web beacons to collect information. This site has no access or control over these cookies. You should review the respective privacy policies on any and all third-party ad servers for more information regarding their practices and how to opt-out.
-
-If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers' websites.
-
-#### Google Analytics
-
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](https://www.google.com/analytics/learn/privacy.html).
+Email links open your mail app. You can review your message and attachments before sending them. For questions about this site, [email me](mailto:dengzhe.hou.a5@tohoku.ac.jp).
