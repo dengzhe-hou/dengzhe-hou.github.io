@@ -10,6 +10,12 @@
 
 exchange:
   - scope: international
+    date: 2026-12-17
+    title: "Q&A moderator at the AI and Machine Learning Workshop (TI-GIP 2026)"
+    with: "Indian Institute of Technology Bombay (IIT Bombay), India"
+    note: "Led the discussion in English after each student presentation during the IIT Bombay delegation’s visit to Tohoku University"
+
+  - scope: international
     date: 2026-12-08
     title: "Research presentation: Research in Cognitive and AI Sciences"
     with: "Universiti Teknologi Malaysia (UTM), Malaysia"
@@ -60,7 +66,7 @@ exchange:
 collaborators:
   - scope: international
     name: Deng Li
-    affiliation: "Lappeenranta-Lahti University of Technology (LUT), Finland"
+    affiliation: "Xiangtan University, China · Alumnus of LUT University, Finland"
     papers: [2026-arxiv-wmip]
 
   - scope: international
