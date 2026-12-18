@@ -115,6 +115,7 @@ redirect_from:
 * *Cognitive Neurodynamics*
 * *Journal of NeuroEngineering and Rehabilitation*
 * *Scientific Reports*
+* *Experimental Brain Research*
 * *Discover Neuroscience*
 * *Frontiers in Artificial Intelligence*
 * European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML PKDD 2026)

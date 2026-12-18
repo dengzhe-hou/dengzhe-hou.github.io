@@ -262,8 +262,9 @@ selected_research:
   - *Scientific Reports*
 
 <details class="news-archive" markdown="1">
-<summary>その他の査読（4 件）</summary>
+<summary>その他の査読（5 件）</summary>
 
+- *Experimental Brain Research*
 - *Discover Neuroscience*
 - *Frontiers in Artificial Intelligence*
 - European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML PKDD 2026)

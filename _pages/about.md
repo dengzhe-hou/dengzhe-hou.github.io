@@ -283,8 +283,9 @@ Supervisors: Prof. [Kazunori Yamada](https://yamada-lab.gr.jp/en/index.html), As
   - *Scientific Reports*
 
 <details class="news-archive" markdown="1">
-<summary>More reviewing (4 venues)</summary>
+<summary>More reviewing (5 venues)</summary>
 
+- *Experimental Brain Research*
 - *Discover Neuroscience*
 - *Frontiers in Artificial Intelligence*
 - European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML PKDD 2026)
