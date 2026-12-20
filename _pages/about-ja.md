@@ -93,7 +93,7 @@ selected_research:
 | **2026年8月** | 論文 [Subject-Specific Analysis of Self-Initiated Attention Shifts from EEG](/publication/2026-arxiv-subject-specific) が **IEEE SMC 2026**（米国ベルビュー）に採択 |
 | **2026年8月** | [TimePre](/publication/2026-tmlr-timepre) が **Transactions on Machine Learning Research (TMLR)** に採択 |
 | **2026年8月** | 東北大学[情報科学研究科](https://www.is.tohoku.ac.jp/jp/)の**研究助成**（代表、Interdisciplinary Research Project Development Support）に採択。「認知科学実験パラダイムに基づくAIシステム認知能力評価プラットフォームの開拓」 |
-| **2026年8月** | arXiv に新しいプレプリント [Control-Diverse Reinforcement Fine-Tuning](/publication/2026-arxiv-cd-rft) を公開。RL による事後学習では、活性が多様に見えても、*制御*はタスク間で共有される一部の要素に集中する。このボトルネックを緩めるとマルチタスク性能が向上する |
+| **2026年8月** | arXiv に新しいプレプリント [Control-Diverse Reinforcement Fine-Tuning](/publication/2026-arxiv-cd-rft)（現在のタイトルは *How Tasks Share Control*）を公開。RL による事後学習では、活性が多様に見えても、*制御*はタスク間で共有される一部の要素に集中する。このボトルネックを緩めるとマルチタスク性能が向上する |
 | **2026年8月** | [第12回 CWRU–東北大学 Data Science in Engineering and Life Sciences シンポジウム](https://sites.google.com/case.edu/2026-cwru-tohoku-symposium/event-program)（米国クリーブランド）で**招待講演**。"From Preprocessing Choices to LLM Agents: Automated and Verifiable Cognitive EEG Analysis" |
 | **2026年8月** | [**科研費 研究活動スタート支援**](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26K25566/)（代表、26K25566）に採択。「注意テンプレートの表象形式：計算モデル階層・脳波・視線追跡による解明」 |
 | **2026年8月** | [Kaggle](https://www.kaggle.com/monkeydz) [ROGII - Wellbore Geology Prediction](https://www.kaggle.com/competitions/rogii-wellbore-geology-prediction) で**銀メダル**（6125チーム中89位） |

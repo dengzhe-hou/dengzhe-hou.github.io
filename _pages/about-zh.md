@@ -93,7 +93,7 @@ selected_research:
 | **2026年8月** | 论文 [Subject-Specific Analysis of Self-Initiated Attention Shifts from EEG](/publication/2026-arxiv-subject-specific) 被 **IEEE SMC 2026**（美国贝尔维尤）接收 |
 | **2026年8月** | [TimePre](/publication/2026-tmlr-timepre) 被 **Transactions on Machine Learning Research (TMLR)** 接收 |
 | **2026年8月** | 获得东北大学[信息科学研究科](https://www.is.tohoku.ac.jp/en/)跨学科研究项目培育支持（Interdisciplinary Research Project Development Support）的**研究资助**（负责人），课题为「認知科学実験パラダイムに基づくAIシステム認知能力評価プラットフォームの開拓」 |
-| **2026年8月** | 在 arXiv 发布新预印本 [Control-Diverse Reinforcement Fine-Tuning](/publication/2026-arxiv-cd-rft)。即使激活看起来很分散，RL 后训练也会把*控制*集中到跨任务共享的少数组件上；缓解这个瓶颈能提升多任务表现 |
+| **2026年8月** | 在 arXiv 发布新预印本 [Control-Diverse Reinforcement Fine-Tuning](/publication/2026-arxiv-cd-rft)（现题为 *How Tasks Share Control*）。即使激活看起来很分散，RL 后训练也会把*控制*集中到跨任务共享的少数组件上；缓解这个瓶颈能提升多任务表现 |
 | **2026年8月** | 在[第 12 届 CWRU–东北大学工程与生命科学数据科学研讨会](https://sites.google.com/case.edu/2026-cwru-tohoku-symposium/event-program)（美国克利夫兰）作**特邀报告**，题目为 "From Preprocessing Choices to LLM Agents: Automated and Verifiable Cognitive EEG Analysis" |
 | **2026年8月** | 获得[**日本学术振兴会科研费 研究活动启动支援**](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26K25566/)（负责人，26K25566），用计算模型层级、脑电和眼动追踪研究注意模板的表征形式 |
 | **2026年8月** | 在 [Kaggle](https://www.kaggle.com/monkeydz) [ROGII - Wellbore Geology Prediction](https://www.kaggle.com/competitions/rogii-wellbore-geology-prediction) 获得**银牌**（6125 支队伍中排名第 89） |
